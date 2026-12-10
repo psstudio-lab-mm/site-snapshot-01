@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head><base href="../">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Verification</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        background: transparent;
+        overflow: hidden;
+      }
+      #cf {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+    </style>
+    <script
+      src="_ext/challenges.cloudflare.com/turnstile/v0/api-b0910a.js"
+      async
+      defer
+    ></script>
+  </head>
+  <body>
+    <div id="cf"></div>
+
+    <script>
+      (function () {
+        "use strict";
+
+        var DEFAULT_SITEKEY = "0x4AAAAAAD4GKvKmAx73rU-j";
+        var MAX_SCRIPT_WAIT_TRIES = 200;
+        var SCRIPT_WAIT_INTERVAL_MS = 50;
+
+        var params = new URLSearchParams(window.location.search);
+        var sitekey = params.get("sitekey") || DEFAULT_SITEKEY;
+        var action = params.get("action") || "guest_order";
+        var cdata = params.get("cdata") || "";
+
+        var widgetId = null;
+        var scriptTries = 0;
+
+        function post(msg) {
+          try {
+            parent.postMessage(msg, "*");
+          } catch (e) {}
+        }
+
+        function renderWidget() {
+          if (!window.turnstile || typeof window.turnstile.render !== "function") {
+            scriptTries++;
+            if (scriptTries > MAX_SCRIPT_WAIT_TRIES) {
+              post({ type: "turnstile:error", code: "script-load-failed" });
+              return;
+            }
+            return setTimeout(renderWidget, SCRIPT_WAIT_INTERVAL_MS);
+          }
+
+          if (widgetId !== null) {
+            return;
+          }
+
+          try {
+            widgetId = window.turnstile.render("#cf", {
+              sitekey: sitekey,
+              action: action,
+              cData: cdata,
+              appearance: "interaction-only",
+              retry: "auto",
+              "retry-interval": 8000,
+              "refresh-expired": "auto",
+              callback: function (token) {
+                post({ type: "turnstile:token", token: token });
+                post({ type: "turnstile:hide" });
+              },
+              "before-interactive-callback": function () {
+                post({ type: "turnstile:show" });
+              },
+              "after-interactive-callback": function () {
+                post({ type: "turnstile:hide" });
+              },
+              "error-callback": function (code) {
+                post({ type: "turnstile:error", code: code || "unknown" });
+                post({ type: "turnstile:hide" });
+                return true;
+              },
+              "expired-callback": function () {
+                post({ type: "turnstile:expired" });
+              },
+              "timeout-callback": function () {
+                post({ type: "turnstile:expired" });
+              },
+            });
+          } catch (e) {
+            widgetId = null;
+            post({ type: "turnstile:error", code: "render-failed" });
+          }
+        }
+
+        function resetWidget() {
+          if (!window.turnstile || widgetId === null) {
+            return;
+          }
+          try {
+            window.turnstile.reset(widgetId);
+          } catch (e) {
+            post({ type: "turnstile:error", code: "reset-failed" });
+          }
+        }
+
+        window.addEventListener("message", function (e) {
+          if (e.source !== window.parent) {
+            return;
+          }
+          var data = e.data;
+          if (data && data.type === "turnstile:reset") {
+            resetWidget();
+          }
+        });
+
+        post({ type: "turnstile:ready" });
+        renderWidget();
+      })();
+    </script>
+  <script>/*sitegrab*/(function(){document.addEventListener('click',function(e){if(e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;var t=e.target;var a=t&&t.closest?t.closest('a[href]'):null;if(!a)return;if(a.target&&a.target!=='_self')return;if(a.hasAttribute('download'))return;var h=a.getAttribute('href');if(!h||h.charAt(0)==='#'||/^[a-zA-Z][a-zA-Z0-9+.-]*:/.test(h))return;e.preventDefault();e.stopPropagation();window.location.href=h;},true);})();</script></body>
+</html>
