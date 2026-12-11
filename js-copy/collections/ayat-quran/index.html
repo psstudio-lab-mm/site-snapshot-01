@@ -1,5 +1,4 @@
-<!DOCTYPE html>
-<html class="ab-lang-ar ab-lang-ready" style="--ab-checkout-shipping-note: &quot;يتم احتساب الشحن والخصم عند إتمام الطلب.&quot;;"><head><script src="_sitegrab/xhr.js"></script><script>/*sitegrab runtime data*/(function(){
+<!DOCTYPE html><html><head><script src="_sitegrab/xhr.js"></script><script>/*sitegrab runtime data*/(function(){
 var X=window.__SG_X||{};
 function ab(u){try{return new URL(typeof u==="string"?u:(u&&u.url),document.baseURI).href;}catch(e){return "";}}
 var of=window.fetch;
@@ -19,19 +18,93 @@ x.getResponseHeader=function(h){return /content-type/i.test(h)?"application/json
 setTimeout(function(){try{x.onreadystatechange&&x.onreadystatechange();}catch(e){}try{x.onload&&x.onload();}catch(e){}try{x.dispatchEvent(new Event("load"));}catch(e){}},0);
 return;}}catch(e){}
 return os.apply(this,arguments);};}catch(e){}
-})();</script><base href="../../"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><link rel="stylesheet" data-href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&amp;display=swap" data-optimized-fonts="true"><style>
+})();</script><base href="../../"><meta charSet="utf-8"/><meta name="viewport" content="width=device-width"/><link rel="stylesheet" data-href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&amp;display=swap" data-optimized-fonts="true"/><style>
 body, html {
     direction: rtl;
   text-align:  right;
 
 }
-          </style><link rel="icon" href="_ext/files.easy-orders.net/1785590233354391028.png"><meta name="google" content="notranslate"><meta name="description" content="تابلوهات وديكور حائط بتصميمات مودرن — إسلامي، طبيعة، أطفال، أبستراكت وأطقم جاليري وول. خامة خشب وقماش عالي الجودة، شحن مجاني لكل المحافظات، والدفع عند الاستلام."><meta property="og:description" content="تابلوهات وديكور حائط بتصميمات مودرن — إسلامي، طبيعة، أطفال، أبستراكت وأطقم جاليري وول. خامة خشب وقماش عالي الجودة، شحن مجاني لكل المحافظات، والدفع عند الاستلام."><meta property="og:image:width" content="800"><meta property="og:image:height" content="800"><meta property="og:site_name" content="JAMILLASTORE | تابلوهات مودرن وديكور حائط لكل بيت"><title>تابلوهات آيات وقرآن الفاخرة</title><meta name="robots" content="index,follow"><meta property="og:title" content="تابلوهات آيات وقرآن الفاخرة"><meta property="og:type" content="category"><meta property="og:image" content="_ext/easyorders.fra1.digitaloceanspaces.com/1786230000267659507.jpg"><meta property="og:image:alt" content="تابلوهات آيات وقرآن الفاخرة"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><link href="_ext/fonts.googleapis.com/css2-74edf3.css" rel="stylesheet" data-optimized-fonts="true"><link rel="icon" href="_ext/files.easy-orders.net/1785590233354391028.png"><style>
-body, html {
-    direction: rtl;
-  text-align:  right;
+          </style><link rel="icon" href="_ext/files.easy-orders.net/1785590233354391028.png"/><script id="tiktok-pixel">
+            !function (w, d, t) {
+              w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var i="https://analytics.tiktok.com/i18n/pixel/events.js";ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=i,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};var o=document.createElement("script");o.type="text/javascript",o.async=!0,o.src=i+"?sdkid="+e+"&lib="+t;var a=document.getElementsByTagName("script")[0];a.parentNode.insertBefore(o,a)};
+              ttq.load( 'DAGR6ARC77U3EU7G7DA0');
 
-}
-          </style><style>
+              ttq.page();
+            }(window, document, 'ttq');    </script><script id="facebook-pixel">
+(function(w, d, s, u) {
+    if (w.fbq) return;
+    let tr = async function() {
+        if (navigator.webdriver) {
+            // alert("Bot detected!");
+            return;
+        }
+
+        if (arguments.length > 2) {
+            
+            let firstArg = arguments[0];
+            let secondArg = arguments[1];
+            let object = arguments[2];
+            if (firstArg.toLowerCase() === 'tracksingle') {
+              return;
+            }
+            if (firstArg === 'track' && secondArg.toLowerCase() === 'purchase') {
+              if (!object.order_id || !object.value) {
+                return;
+              }
+                // check if order created
+                const order = await fetch('https://api.easy-orders.net/api/v1/orders/validate-pixel', {
+                  method: 'POST',
+                  headers: {
+                    'Content-Type': 'application/json',
+                  },
+                  body: JSON.stringify({
+                    order_id: object.order_id,
+                  }),
+                });
+                if (order.status !== 200) {
+                  return;
+                }
+
+            }
+
+            if (secondArg.toLowerCase() === 'addtocart') {
+              if ((!object.content_ids && !object.content_type) || !object.value) {
+                return;
+              }
+            }
+            
+            n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
+
+          } else {
+           if (arguments.length == 2) {
+            let firstArg = arguments[0];
+            let secondArg = arguments[1];
+            if (secondArg.toLowerCase() === 'addtocart' || secondArg.toLowerCase() === 'purchase') {
+             return;
+            }
+            n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
+           }
+          }
+    };
+    let n = w.fbq = tr;
+   
+
+    n.queue = []; n.loaded = true; n.version = '2.0';
+    Object.defineProperty(w, "fbq", {
+        configurable: false, // Can't be deleted
+        writable: false,     // Can't be reassigned
+        value: tr
+    });
+
+    let t = d.createElement(s);
+    t.async = true; t.src = u;
+
+    let x = d.getElementsByTagName(s)[0];
+    x.parentNode.insertBefore(t, x);
+})(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+            fbq('init', '4158025454456454');
+ 
+            fbq('track', 'PageView');    </script><meta name="google" content="notranslate"/><meta name="description" content="تابلوهات وديكور حائط بتصميمات مودرن — إسلامي، طبيعة، أطفال، أبستراكت وأطقم جاليري وول. خامة خشب وقماش عالي الجودة، شحن مجاني لكل المحافظات، والدفع عند الاستلام."/><meta property="og:description" content="تابلوهات وديكور حائط بتصميمات مودرن — إسلامي، طبيعة، أطفال، أبستراكت وأطقم جاليري وول. خامة خشب وقماش عالي الجودة، شحن مجاني لكل المحافظات، والدفع عند الاستلام."/><meta property="og:image:width" content="800"/><meta property="og:image:height" content="800"/><meta property="og:site_name" content="JAMILLASTORE | تابلوهات مودرن وديكور حائط لكل بيت"/><style>
             :root {
               --color-primary: 21, 30, 33; --color-a11y: 255, 255, 255;
             }
@@ -53,9 +126,9 @@ body, html {
             textarea,
             dd,
             dt {
-              font-family: "Cairo";
+              font-family: &quot;Cairo&quot;;
             }
-          </style><meta name="next-head-count" content="18"><link rel="preload" href="_ext/cdn.easy-orders.net/_next/static/css/ba9ad728e4ba77c1.css" as="style"><link rel="stylesheet" href="_ext/cdn.easy-orders.net/_next/static/css/ba9ad728e4ba77c1.css" data-n-g=""><noscript data-n-css=""></noscript><script type="text/javascript" async="" src="https://analytics.tiktok.com/i18n/pixel/static/identify_f7846436.js"></script><script defer="" nomodule="" src="_ext/cdn.easy-orders.net/_next/static/chunks/polyfills-c67a75d1b6f99dc8.js"></script><script defer="" src="_ext/cdn.easy-orders.net/_next/static/chunks/3790-c0f1e4754d5e2a58.js"></script><script defer="" src="_ext/cdn.easy-orders.net/_next/static/chunks/5319.2d429c125a0d294f.js"></script><script defer="" src="_ext/cdn.easy-orders.net/_next/static/chunks/7649.fe00d1381a90eb65.js"></script><script src="_ext/cdn.easy-orders.net/_next/static/chunks/webpack-aa4edb2d20c1a0b0.js" defer=""></script><script src="_ext/cdn.easy-orders.net/_next/static/chunks/framework-3236775a9ca336a2.js" defer=""></script><script src="_ext/cdn.easy-orders.net/_next/static/chunks/main-cd21fba45de985da.js" defer=""></script><script src="_ext/cdn.easy-orders.net/_next/static/chunks/pages/_app-27bcf2986e47b548.js" defer=""></script><script src="_ext/cdn.easy-orders.net/_next/static/chunks/cb355538-9137829273cbbc77.js" defer=""></script><script src="_ext/cdn.easy-orders.net/_next/static/chunks/5d416436-6d5cacaf0a6f31f3.js" defer=""></script><script src="_ext/cdn.easy-orders.net/_next/static/chunks/719-f3b3d82f8543b3e0.js" defer=""></script><script src="_ext/cdn.easy-orders.net/_next/static/chunks/3484-63d5eb5cdf40056c.js" defer=""></script><script src="_ext/cdn.easy-orders.net/_next/static/chunks/3308-d2ecf01c98285fc1.js" defer=""></script><script src="_ext/cdn.easy-orders.net/_next/static/chunks/3707-126515f3b3e6ccea.js" defer=""></script><script src="_ext/cdn.easy-orders.net/_next/static/chunks/6443-ba344562b915bfc4.js" defer=""></script><script src="_ext/cdn.easy-orders.net/_next/static/chunks/pages/collections/id--d5fa02a473ab87f8.js" defer=""></script><script src="_ext/cdn.easy-orders.net/_next/static/v4.0.74/_buildManifest.js" defer=""></script><script src="_ext/cdn.easy-orders.net/_next/static/v4.0.74/_ssgManifest.js" defer=""></script><link rel="stylesheet" href="_ext/fonts.googleapis.com/css2-74edf3.css"><style id="_goober"> @keyframes go2264125279{from{transform:scale(0) rotate(45deg);opacity:0;}to{transform:scale(1) rotate(45deg);opacity:1;}}@keyframes go3020080000{from{transform:scale(0);opacity:0;}to{transform:scale(1);opacity:1;}}@keyframes go463499852{from{transform:scale(0) rotate(90deg);opacity:0;}to{transform:scale(1) rotate(90deg);opacity:1;}}@keyframes go1268368563{from{transform:rotate(0deg);}to{transform:rotate(360deg);}}@keyframes go1310225428{from{transform:scale(0) rotate(45deg);opacity:0;}to{transform:scale(1) rotate(45deg);opacity:1;}}@keyframes go651618207{0%{height:0;width:0;opacity:0;}40%{height:0;width:6px;opacity:1;}100%{opacity:1;height:10px;}}@keyframes go901347462{from{transform:scale(0.6);opacity:0.4;}to{transform:scale(1);opacity:1;}}.go4109123758{z-index:9999;}.go4109123758 > *{pointer-events:auto;}</style></head><body><div id="__next"><div><style>
+          </style><title>تابلوهات آيات وقرآن الفاخرة</title><meta name="robots" content="noindex, nofollow"/><meta property="og:title" content="تابلوهات آيات وقرآن الفاخرة"/><meta property="og:type" content="category"/><meta property="og:image" content="_ext/easyorders.fra1.digitaloceanspaces.com/1786230000267659507.jpg"/><meta property="og:image:alt" content="تابلوهات آيات وقرآن الفاخرة"/><meta name="next-head-count" content="19"/><link rel="preload" href="_ext/cdn.easy-orders.net/_next/static/css/ba9ad728e4ba77c1.css" as="style"/><link rel="stylesheet" href="_ext/cdn.easy-orders.net/_next/static/css/ba9ad728e4ba77c1.css" data-n-g=""/><noscript data-n-css=""></noscript><script defer="" nomodule="" src="_ext/cdn.easy-orders.net/_next/static/chunks/polyfills-c67a75d1b6f99dc8.js"></script><script defer="" src="_ext/cdn.easy-orders.net/_next/static/chunks/3790-c0f1e4754d5e2a58.js"></script><script defer="" src="_ext/cdn.easy-orders.net/_next/static/chunks/5319.2d429c125a0d294f.js"></script><script defer="" src="_ext/cdn.easy-orders.net/_next/static/chunks/7649.fe00d1381a90eb65.js"></script><script src="_ext/cdn.easy-orders.net/_next/static/chunks/webpack-aa4edb2d20c1a0b0.js" defer=""></script><script src="_ext/cdn.easy-orders.net/_next/static/chunks/framework-3236775a9ca336a2.js" defer=""></script><script src="_ext/cdn.easy-orders.net/_next/static/chunks/main-cd21fba45de985da.js" defer=""></script><script src="_ext/cdn.easy-orders.net/_next/static/chunks/pages/_app-27bcf2986e47b548.js" defer=""></script><script src="_ext/cdn.easy-orders.net/_next/static/chunks/cb355538-9137829273cbbc77.js" defer=""></script><script src="_ext/cdn.easy-orders.net/_next/static/chunks/5d416436-6d5cacaf0a6f31f3.js" defer=""></script><script src="_ext/cdn.easy-orders.net/_next/static/chunks/719-f3b3d82f8543b3e0.js" defer=""></script><script src="_ext/cdn.easy-orders.net/_next/static/chunks/3484-63d5eb5cdf40056c.js" defer=""></script><script src="_ext/cdn.easy-orders.net/_next/static/chunks/3308-d2ecf01c98285fc1.js" defer=""></script><script src="_ext/cdn.easy-orders.net/_next/static/chunks/3707-126515f3b3e6ccea.js" defer=""></script><script src="_ext/cdn.easy-orders.net/_next/static/chunks/6443-ba344562b915bfc4.js" defer=""></script><script src="_ext/cdn.easy-orders.net/_next/static/chunks/pages/collections/id--d5fa02a473ab87f8.js" defer=""></script><script src="_ext/cdn.easy-orders.net/_next/static/v4.0.74/_buildManifest.js" defer=""></script><script src="_ext/cdn.easy-orders.net/_next/static/v4.0.74/_ssgManifest.js" defer=""></script><link rel="stylesheet" href="_ext/fonts.googleapis.com/css2-1b4625.css"/></head><body><div id="__next"><div><style>
 /* ============================================================
    باليتة وتصليحات جميلة — BRAND.md
    محطوطة هنا (كود الهيد) بأولوية أعلى عشان تكسب كتلة :root
@@ -173,206 +246,7 @@ img[loading="lazy"]:not([width]):not([height]){ aspect-ratio:1/1.2; height:auto;
 .trust-promise img,.trust-promise svg{ width:52px; height:52px; object-fit:contain; flex:0 0 52px; }
 .ab-comparison-section,.eo-home-section.editorial-feature,.eo-home-section.custom-static-promo{ content-visibility:auto; contain-intrinsic-size:auto 600px; }
 @media (prefers-reduced-motion:reduce){ *,*::before,*::after{ animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; } }
-</style></div><style>:root{--hd-bg:#FFFFFF;--ann-bg:#151E21;--body-bg:#FFFFFF;--hd-text:#151E21;--ann-text:#E9E1D3;--input-bg:#FFFFFF;--body-text:#151E21;--buy-btn-bg:#151E21;--crt-btn-bg:#FFFFFF;--input-text:#151E21;--buy-btn-text:#E9E1D3;--crt-btn-text:#151E21;--input-border:#E5E0D8;--buy-btn-border:#151E21;--crt-btn-border:#E5E0D8;--checkout-form-bg:#F5F4F2;--product-name-text:#151E21;--product-price-text:#5F6A6E;--checkout-heading-text:#151E21;--product-sale-price-text:#151E21}</style><link rel="stylesheet" href="_ext/files.easy-orders.net/1796131131796981679style.css"><div></div><div class="app_container flex flex-1 flex-col relative"><div><style>
-/* ملحوظة: أي نص برا وسم style بيظهر على الموقع كنص عادي — متحطش تعليقات هنا */
-/* ---------- اللوجو ---------- */
-:root{ --home-logo-filter: none !important; }
-.ab-theme.is-homepage:not(.scrolled) .ab-header .ab-logo img,
-html.ab-route-home .ab-theme:not(.scrolled) .ab-header .ab-logo img,
-body.is-home .ab-theme:not(.scrolled) .ab-header .ab-logo img,
-.ab-header .ab-logo img{ filter:none !important; -webkit-filter:none !important; }
-.ab-header .ab-logo{ flex:0 0 auto !important; display:flex !important; align-items:center !important; }
-.ab-header .ab-logo img{ height:42px !important; max-height:42px !important; width:auto !important; object-fit:contain !important; }
-@media (max-width:768px){ .ab-header .ab-logo img{ height:34px !important; max-height:34px !important; } }
-
-/* ---------- لوجو الفوتر الذهبي ---------- */
-.ab-footer-logo img{
-  content:url('_ext/files.easy-orders.net/1785590606274743980.png') !important;
-  height:44px !important; width:auto !important; object-fit:contain !important;
-}
-
-/* ---------- 1) أيقونات الهيدر داكنة دايماً ----------
-   الثيم بيخليها بيضا في الصفحة الرئيسية بس (تصميمه الأصلي كان هيدر
-   شفاف فوق هيرو داكن). هيدرنا أبيض فكانت بتختفي. الأيقونات مرسومة
-   بـ mask فلونها بييجي من background-color مش من stroke. */
-.ab-header .ab-icon-btn::before, .ab-header .ab-hamburger::before,
-.ab-header .cart-btn::before, .ab-header .search-btn::before{
-  background-color:#151E21 !important; width:20px !important; height:20px !important;
-}
-
-/* ---------- تفاصيل المنيو ---------- */
-.ab-nav a{ font-size:13px !important; font-weight:400 !important; letter-spacing:.06em !important; opacity:.82; transition:opacity .2s ease !important; }
-.ab-nav a:hover{ opacity:1 !important; }
-.ab-announce{ font-size:11px !important; letter-spacing:.06em !important; }
-
-/* ---------- 2) إصلاح منيو الموبايل ----------
-   الهامبرجر بيضيف .ab-open ويحرّك المنيو مكانه والأوفرلاي بيظهر،
-   لكن visibility بيفضل hidden — فالشاشة بتضلم ومفيش منيو.
-   ده كان سبب «الأقسام مش ظاهرة في الموبايل». */
-.ab-mobile-menu.ab-open, .ab-mobile-menu.ab-open *{ visibility:visible !important; }
-.ab-mobile-overlay.ab-open{ visibility:visible !important; }
-.ab-mobile-menu.ab-open a{ color:#151E21 !important; }
-
-/* ---------- 3 و 4) أيقونات اتقفلت لصفر عرض جوه الفلكس ---------- */
-.ab-footer-subscribe-btn svg{ width:20px !important; height:20px !important; flex:0 0 20px !important; min-width:20px !important; }
-.ab-fixed-buy-qty-btn{ width:34px !important; height:34px !important; flex:0 0 34px !important; min-width:34px !important; }
-
-/* ---------- 5) شيل Powered by easyorders ---------- */
-.ab-footer-powered{ display:none !important; }
-
-/* ---------- زرار إضافة السلة على كروت المنتجات ----------
-   الثيم بيخفيه بـ display:none. خليناه دايرة بيضا بأيقونة داكنة. */
-.ab-plist-add-btn, .ab-pgrid-add-btn, .ab-featured-add-btn{
-  display:flex !important; align-items:center !important; justify-content:center !important;
-  opacity:1 !important; visibility:visible !important;
-  width:40px !important; height:40px !important; min-width:40px !important;
-  padding:0 !important; border-radius:50% !important;
-  background:#FFFFFF !important; border:1px solid #E5E0D8 !important;
-  box-shadow:0 2px 10px rgba(21,30,33,.12) !important;
-  transition:background .2s ease, transform .2s ease !important;
-}
-.ab-plist-add-btn::before, .ab-pgrid-add-btn::before, .ab-featured-add-btn::before{
-  background-color:#151E21 !important; width:19px !important; height:19px !important;
-}
-.ab-plist-add-btn:hover, .ab-pgrid-add-btn:hover, .ab-featured-add-btn:hover{
-  background:#151E21 !important; transform:scale(1.06) !important;
-}
-.ab-plist-add-btn:hover::before, .ab-pgrid-add-btn:hover::before, .ab-featured-add-btn:hover::before{
-  background-color:#E9E1D3 !important;
-}
-
-/* ---------- 6) باليتة البراند + خلفية كريمي ---------- */
-:root{
-  --brand-dark:#151E21; --brand-gold:#D3A24A; --brand-cream:#E9E1D3;
-  --brand-surface:#F5F4F2; --brand-muted:#5F6A6E; --brand-border:#E5E0D8;
-  --body-bg:#F5F4F2 !important; --body-text:#151E21 !important;
-  --hd-bg:#FFFFFF !important; --hd-text:#151E21 !important;
-  --ann-bg:#151E21 !important; --ann-text:#E9E1D3 !important;
-  --ft-bg:#151E21 !important; --ft-text:#E9E1D3 !important;
-  --buy-btn-bg:#151E21 !important; --buy-btn-text:#E9E1D3 !important; --buy-btn-border:#151E21 !important;
-  --crt-btn-bg:#FFFFFF !important; --crt-btn-text:#151E21 !important; --crt-btn-border:#E5E0D8 !important;
-  --product-name-text:#151E21 !important; --product-price-text:#5F6A6E !important; --product-sale-price-text:#151E21 !important;
-  --input-bg:#FFFFFF !important; --input-text:#151E21 !important; --input-border:#E5E0D8 !important;
-  --checkout-form-bg:#FFFFFF !important; --checkout-heading-text:#151E21 !important;
-}
-body{ background:#F5F4F2 !important; }
-
-.ab-header{ background:#FFFFFF !important; border-bottom:1px solid #E5E0D8 !important; }
-.ab-header, .ab-header a, .ab-nav a, .ab-icon-btn, .ab-hamburger, .ab-cart-count{ color:#151E21 !important; }
-.ab-featured-price, .ab-price-sale{ color:#151E21 !important; }
-.ab-price-old{ color:#5F6A6E !important; }
-.ab-sale-badge, .ab-featured-badge{ background:#D3A24A !important; color:#151E21 !important; }
-.ab-featured-card, .ab-pgrid-card, .ab-plist-card{ background:#FFFFFF !important; border:1px solid #E5E0D8 !important; }
-.ab-featured-card:hover{ border-color:#151E21 !important; box-shadow:0 4px 20px rgba(21,30,33,.10) !important; }
-.ab-featured-hero{ background:#FFFFFF !important; }
-.ab-featured-hero-cta{ background:#151E21 !important; color:#E9E1D3 !important; }
-.content_container h2, .content_container h3,
-.ab-featured-products h2, .ab-featured-products h3{ color:#151E21 !important; }
-.content_container h2::after, .content_container h3::after,
-.ab-featured-products h2::after, .ab-featured-products h3::after{ background:#D3A24A !important; }
-input, select, textarea{ background:#FFFFFF !important; border:1px solid #E5E0D8 !important; color:#151E21 !important; }
-input:focus, select:focus, textarea:focus{ border-color:#151E21 !important; box-shadow:0 0 0 2px rgba(21,30,33,.12) !important; }
-button[type="submit"]{ background:#151E21 !important; color:#E9E1D3 !important; }
-.ab-footer-links a:hover{ color:#D3A24A !important; }
-.ab-footer-subscribe-btn{ background:#D3A24A !important; color:#151E21 !important; }
-.ab-comparison-title{ color:#151E21 !important; }
-.ab-comp-handle-circle{ background:#D3A24A !important; }
-.ab-comp-image-label{ background:rgba(21,30,33,.85) !important; color:#E9E1D3 !important; }
-
-/* ---------- 7) كان هنا 112 بكسل فوق شهادات الثقة عشان الهيدر الثابت كان
-   بيقصّها لما كانت أول بلوك. دلوقتي الهيرو بقى الأول والهيرو شايل المسافة
-   دي بنفسه، فالـ112 بقت فراغ ميت -- رجّعناها لـ20. ---------- */
-main.container_class .trust-promise{
-  padding-top:20px !important;
-}
-
-/* ---------- 8) نفس البلوك في الموبايل واخد مساحة كبيرة قوي (2x2 مربعات
-   بنص كامل تحت كل عنوان) -- تصغير الأيقونة والخط وتقليل المسافات ---------- */
-@media (max-width:768px){
-  .trust-promise{ padding:10px 10px !important; }
-  .trust-promise__row{ display:grid !important; grid-template-columns:1fr 1fr !important; gap:8px 6px !important; }
-  .trust-promise__icon-wrap{ width:26px !important; height:26px !important; }
-  .trust-promise__title{ font-size:10.5px !important; line-height:1.25 !important; margin-bottom:1px !important; }
-  .trust-promise__desc{ font-size:8.5px !important; line-height:1.2 !important; }
-}
-
-/* ---------- 10) بلوك الأقسام (Category mosaic) واقف في عمود واحد
-   بعرض الشاشة كامل في الموبايل -- بنجبره ياخد عمودين ---------- */
-@media (max-width:768px){
-  .category-mosaic__grid{ display:grid !important; grid-template-columns:1fr 1fr !important; gap:8px !important; }
-}
-
-/* ---------- 11) الأسئلة الشائعة -- كل سؤال كان واخد 108 بكسل، معظمها
-   مسافة فاضية (padding-bottom:14 + margin-bottom:26 على العنوان).
-   بعد التصغير السؤال بيبقى حوالي 53 بكسل -- نص الطول. ---------- */
-.szh-accordion__item{ margin-bottom:8px !important; }
-.szh-accordion__item-heading{ padding:0 !important; margin:0 !important; }
-/* الثيم بيحط برواز أسود صافي #000 وظل صلب -6px 6px (ستايل brutalist)
-   -- مش من باليتة البراند. بنرجّعه لبرواز البراند الهادي. */
-.szh-accordion__item{ border:1px solid #E5E0D8 !important; box-shadow:none !important;
-  background:#FFFFFF !important; border-radius:10px !important; transition:border-color .2s ease !important; }
-.szh-accordion__item:hover{ border-color:#D3A24A !important; }
-.szh-accordion__item-btn{ color:#151E21 !important; }
-.szh-accordion__item-panel p{ color:#5F6A6E !important; }
-.szh-accordion__item-btn{ font-size:15px !important; padding:12px 14px !important; }
-.szh-accordion__item-btn svg{ width:18px !important; height:18px !important; }
-.szh-accordion__item-panel{ padding:0 14px 12px !important; }
-.szh-accordion__item-panel p{ font-size:14px !important; line-height:1.7 !important; }
-@media (max-width:768px){
-  .szh-accordion__item{ margin-bottom:6px !important; }
-  .szh-accordion__item-btn{ font-size:13.5px !important; padding:10px 12px !important; }
-  .szh-accordion__item-btn svg{ width:16px !important; height:16px !important; }
-  .szh-accordion__item-panel{ padding:0 12px 10px !important; }
-  .szh-accordion__item-panel p{ font-size:12.5px !important; }
-}
-
-/* ---------- 12) صفحة المنتج -- الوصف كله (المقاس والخامة والضمان) كان
-   متخبي ورا زرار «الوصف» بـ display:none، والعميل لازم يدوس عشان يشوفه.
-   دي أهم معلومات قبل الطلب فبنخليها مفتوحة على طول. ---------- */
-.lq-desc-panel{ display:block !important; }
-.lq-desc-toggle{ cursor:default !important; pointer-events:none !important; }
-.lq-desc-chevron{ display:none !important; }
-.lq-desc-toggle{ font-size:15px !important; font-weight:600 !important; color:#151E21 !important; }
-.lq-desc-content, .lq-desc-content .ql-editor{ line-height:1.9 !important; }
-@media (max-width:768px){
-  .lq-desc-toggle{ font-size:14px !important; }
-  .lq-desc-content, .lq-desc-content .ql-editor{ font-size:13.5px !important; line-height:1.8 !important; }
-}
-
-/* ---------- 13) بلوك «مش طباعة — ده شغل إيد» (Editorial feature) --------
-   لسه مفيهوش صورة، والثيم بيحط مكانها مربع رمادي فاضي 549 بكسل.
-   بنخفي عمود الصورة طول ما الـplaceholder موجود -- أول ما ترفع صورة
-   الـplaceholder بيختفي والعمود بيرجع لوحده من غير ما تلمس الكود. */
-.editorial-feature__media:has(.editorial-feature__placeholder){ display:none !important; }
-.editorial-feature__grid:has(.editorial-feature__placeholder){
-  grid-template-columns:1fr !important; max-width:760px !important; margin-inline:auto !important; }
-.editorial-feature__grid:has(.editorial-feature__placeholder) .editorial-feature__copy{ text-align:center !important; }
-.editorial-feature__grid:has(.editorial-feature__placeholder) .editorial-feature__link{ margin-inline:auto !important; }
-
-/* ---------- 14) شريط «شحن مجاني · الدفع عند الاستلام» (Promo Banner) ------
-   الثيم بيحط خلفية زرقاء رمادية #7C95A8 (لون القالب) وارتفاع 513 بكسل
-   وهو مجرد شريط نص وزرار. بنرجّعه للون البراند وبنقلل الارتفاع. */
-.custom-static-promo-inner{ background:#151E21 !important; min-height:0 !important; padding:52px 24px !important; }
-/* الـcontent جواه padding 219px فوق و137px تحت -- متحسوب لصورة خلفية
-   والنص واقف في ركن. من غير صورة بيبقى 356 بكسل فراغ. */
-.custom-static-promo-content{ padding:0 !important; text-align:center !important;
-  display:flex !important; flex-direction:column !important; align-items:center !important; gap:12px !important; }
-.custom-static-promo-content h2{ font-size:30px !important; margin:0 !important; }
-.custom-static-promo-content h3{ font-size:15px !important; margin:0 !important; max-width:560px !important; }
-/* ⚠️ قاعدة `.content_container h2` في القسم 6 فوق بتخلي كل العناوين #151E21،
-   والشريط ده خلفيته #151E21 كمان -- يعني نص أسود على أسود. محتاجين تخصيص
-   أعلى (كلاسين) عشان نكسبها، مش نفس التخصيص. */
-.custom-static-promo .custom-static-promo-content h2{ color:#E9E1D3 !important; }
-.custom-static-promo .custom-static-promo-content h3{ color:#A9B0B2 !important; }
-.custom-static-promo-btn{ background:#D3A24A !important; color:#151E21 !important;
-  font-weight:600 !important; margin-top:6px !important; }
-.custom-static-promo-btn:hover{ background:#E9E1D3 !important; }
-@media (max-width:768px){
-  .custom-static-promo-inner{ padding:34px 18px !important; }
-  .custom-static-promo-content h2{ font-size:21px !important; }
-  .custom-static-promo-content h3{ font-size:13px !important; }
-}
-</style></div><div class=""><div data-store-header="true"><script>
+</style></div><style>:root{--hd-bg:#FFFFFF;--ann-bg:#151E21;--body-bg:#FFFFFF;--hd-text:#151E21;--ann-text:#E9E1D3;--input-bg:#FFFFFF;--body-text:#151E21;--buy-btn-bg:#151E21;--crt-btn-bg:#FFFFFF;--input-text:#151E21;--buy-btn-text:#E9E1D3;--crt-btn-text:#151E21;--input-border:#E5E0D8;--buy-btn-border:#151E21;--crt-btn-border:#E5E0D8;--checkout-form-bg:#F5F4F2;--product-name-text:#151E21;--product-price-text:#5F6A6E;--checkout-heading-text:#151E21;--product-sale-price-text:#151E21}</style><link rel="stylesheet" href="_ext/files.easy-orders.net/1796131131796981679style.css"/><div></div><div class="app_container flex flex-1 flex-col relative"><div class=""><div data-store-header="true"><script>
   (function () {
     var path = window.location.pathname.replace(/\/+$/, "");
     var isHomeRoute = path === "" || /^\/[a-z]{2}$/.test(path);
@@ -380,7 +254,7 @@ main.container_class .trust-promise{
     else document.documentElement.classList.remove("ab-route-home");
   })();
 </script>
-<div class="ab-theme ab-ready" data-scroll-init="1">
+<div class="ab-theme">
   
   
   
@@ -458,28 +332,55 @@ main.container_class .trust-promise{
         <script>document.documentElement.classList.add("ab-nav-pending");</script>
         <button id="eo-menu-btn" class="ab-hamburger" aria-label="Menu">
 <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <path d="M1 3.5H13" stroke="currentColor" stroke-width="1" stroke-linecap="round"></path>
-  <path d="M1 10.5H13" stroke="currentColor" stroke-width="1" stroke-linecap="round"></path>
+  <path d="M1 3.5H13" stroke="currentColor" stroke-width='1' stroke-linecap="round"></path>
+  <path d="M1 10.5H13" stroke="currentColor" stroke-width='1' stroke-linecap="round"></path>
 </svg>        </button>
-        <a href="search/index.html" class="ab-icon-btn search-btn ab-mobile-search focus-handled" aria-label="Search"></a>
-        <nav class="ab-nav ab-nav--ready"><a href="index.html" data-ar="الرئيسية" data-i18n-default-text="Home">الرئيسية</a><a href="collections/new-arrivals/index.html">وصل حديثاً</a><a href="collections/tamanina-tooleya/index.html">تابلوهات الطمأنينة</a><a href="collections/sa3ada-ardeya/index.html">تابلوهات السعادة</a><a href="collections/sakina/index.html">تابلوهات السكينة</a><a href="collections/ayat-quran/index.html">تابلوهات آيات وقرآن الفاخرة</a><a href="collections/moled-nabawy/index.html">دعوة تستقبل بيها ضيوفك</a></nav>
+        <a href="search/index.html" class="ab-icon-btn search-btn ab-mobile-search" aria-label="Search"></a>
+        <nav class="ab-nav">
+          <a href="index.html" data-ar="الرئيسية">Home</a>
+          
+            
+              <a href="collections/new-arrivals/index.html">وصل حديثاً</a>
+            
+          
+            
+              <a href="collections/tamanina-tooleya/index.html">تابلوهات الطمأنينة</a>
+            
+          
+            
+              <a href="collections/sa3ada-ardeya/index.html">تابلوهات السعادة</a>
+            
+          
+            
+              <a href="collections/sakina/index.html">تابلوهات السكينة</a>
+            
+          
+            
+              <a href="collections/ayat-quran/index.html">تابلوهات آيات وقرآن الفاخرة</a>
+            
+          
+            
+              <a href="collections/moled-nabawy/index.html">دعوة تستقبل بيها ضيوفك</a>
+            
+          
+        </nav>
       </div>
 
       <div class="header-col-center">
         <a href="index.html" class="ab-logo">
-          <img src="_ext/files.easy-orders.net/1785590211820727500.png" alt="JAMILLASTORE | تابلوهات مودرن وديكور حائط لكل بيت">
+          <img src="_ext/files.easy-orders.net/1785590211820727500.png" alt="JAMILLASTORE | تابلوهات مودرن وديكور حائط لكل بيت" />
         </a>
       </div>
 
       <div class="header-col-right">
-        <button type="button" id="header-lang-btn" class="ab-icon-btn lang-btn" aria-label="Change Language" hidden="" onclick="this.dispatchEvent(new CustomEvent('lang-click',{bubbles:true,detail:{anchor:this}}))"></button>
+        <button type="button" id="header-lang-btn" class="ab-icon-btn lang-btn" aria-label="Change Language" hidden onclick="this.dispatchEvent(new CustomEvent('lang-click',{bubbles:true,detail:{anchor:this}}))"></button>
 
-        <a href="search/index.html" class="ab-icon-btn search-btn ab-mobile-search focus-handled" aria-label="Search"></a>
+        <a href="search/index.html" class="ab-icon-btn search-btn ab-mobile-search" aria-label="Search"></a>
 
          
 
         <button type="button" class="ab-icon-btn cart-btn" aria-label="Cart" onclick="this.dispatchEvent(new CustomEvent('cart-click',{bubbles:true}))">
-          <span id="header-cart-count" class="ab-cart-count" data-count-kind="cart" hidden=""></span>
+          <span id="header-cart-count" class="ab-cart-count" data-count-kind="cart" hidden>0</span>
         </button>
         
       </div>
@@ -492,11 +393,11 @@ main.container_class .trust-promise{
     <div class="ab-mobile-menu-header">
       <button id="eo-mobile-close" class="ab-mobile-close" aria-label="Close menu"></button>
       <a href="index.html" class="ab-logo">
-        <img src="_ext/files.easy-orders.net/1785590211820727500.png" alt="JAMILLASTORE | تابلوهات مودرن وديكور حائط لكل بيت">
+        <img src="_ext/files.easy-orders.net/1785590211820727500.png" alt="JAMILLASTORE | تابلوهات مودرن وديكور حائط لكل بيت" />
       </a>
     </div>
     <nav class="ab-mobile-nav">
-      <a href="index.html"><span data-ar="الرئيسية" data-i18n-default-text="Home">الرئيسية</span></a>
+      <a href="index.html"><span data-ar="الرئيسية">Home</span></a>
       
         
           <a href="collections/new-arrivals/index.html"><span>وصل حديثاً</span></a>
@@ -524,7 +425,7 @@ main.container_class .trust-promise{
       
     </nav>
     <div class="ab-mobile-nav-footer">
-      <button type="button" id="header-lang-mobile" class="ab-mobile-account-link ab-mobile-account-link--lang lang-btn" aria-label="Change Language" data-ar-label="تغيير اللغة" hidden="" data-lang-init="1">
+      <button type="button" id="header-lang-mobile" class="ab-mobile-account-link ab-mobile-account-link--lang lang-btn" aria-label="Change Language" data-ar-label="تغيير اللغة" hidden>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="m5 8 6 6"></path>
           <path d="m4 14 6-6 2-3"></path>
@@ -533,13 +434,13 @@ main.container_class .trust-promise{
           <path d="m22 22-5-10-5 10"></path>
           <path d="M14 18h6"></path>
         </svg>
-        <span data-ar="تغيير اللغة" data-fr="Changer de langue" data-es="Cambiar idioma" data-it="Cambia lingua" data-de="Sprache ändern" data-i18n-default-text="Change Language">تغيير اللغة</span>
+        <span data-ar="تغيير اللغة" data-fr="Changer de langue" data-es="Cambiar idioma" data-it="Cambia lingua" data-de="Sprache ändern">Change Language</span>
       </button>
     </div>
   </div>
 </div>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 </div></div><div style="position:fixed;z-index:9999;top:16px;left:16px;right:16px;bottom:16px;pointer-events:none"></div><main class="collection_container"><div><div dir="rtl" style="font-family:Cairo,sans-serif;">
 <p style="font-size:16px;line-height:1.9;color:#3d4550;margin:0 0 12px;">أفخم ما نصنعه. خلفية خشب محفورة حفر غائر بأسماء الله الحسنى وبالخط العربي، وفوقها الآية بارزة بعنصر مشغول بالإيد — نسيج عتيق، سجاد أصلي، أو بوكليه فرنسي — والكل جوّه إطار خشبي متين. قطعة بتلعب بالضوء والظل، مش صورة مطبوعة على قماش.</p>
 <div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;">
@@ -549,542 +450,9 @@ main.container_class .trust-promise{
 <span style="background:#f2efe9;color:#2c333b;border-radius:999px;padding:7px 14px;font-size:14px;">ضمان سنة كاملة</span>
 </div>
 <table style="width:100%;border-collapse:collapse;font-size:15px;">
-<tbody><tr style="background:#2c333b;color:#fff;"><th style="padding:10px;text-align:right;">المقاس</th><th style="padding:10px;text-align:right;">مناسب لإيه</th><th style="padding:10px;text-align:right;">القطع</th></tr>
+<tr style="background:#2c333b;color:#fff;"><th style="padding:10px;text-align:right;">المقاس</th><th style="padding:10px;text-align:right;">مناسب لإيه</th><th style="padding:10px;text-align:right;">القطع</th></tr>
 <tr style="border-bottom:1px solid #e5e0d8;"><td style="padding:10px;">120×60</td><td style="padding:10px;">حيطة عريضة جداً فوق كنبة كبيرة</td><td style="padding:10px;">جنة</td></tr>
 <tr style="border-bottom:1px solid #e5e0d8;"><td style="padding:10px;">100×70</td><td style="padding:10px;">القطعة المحورية في الصالة</td><td style="padding:10px;">سلطان · وقار · ياقوت · فضل الله</td></tr>
 <tr><td style="padding:10px;">50×90</td><td style="padding:10px;">حيطة ضيقة أو جنب الباب</td><td style="padding:10px;">مقام الرزق</td></tr>
-</tbody></table>
-</div></div><div class="w-full lg:-ms-9"><div class="category_section_header mb-7 flex items-center justify-between pt-3"><h1 class="text-2xl font-bold text-heading category_section_header_title inline-flex pb-1">تابلوهات آيات وقرآن الفاخرة</h1><div class="relative z-10 ms-2 lg:ms-0"><button class="text-heading flex items-center rounded-md border border-gray-300 px-4 py-2 text-sm font-semibold transition duration-200 ease-in-out text-start hover:bg-gray-200 focus:outline-none" id="headlessui-listbox-button-:R39kqk6:" type="button" aria-haspopup="listbox" aria-expanded="false" data-headlessui-state=""><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true" class="h-5 w-5 text-gray-400" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" d="M8 9l4-4 4 4m0 6l-4 4-4-4"></path></svg><span class="px-2.5">الأعلى تقييما</span></button></div></div><div><div>
-<section class="ab-pgrid">
-  <div class="ab-pgrid-wrap ab-pgrid-wrap--no-hero">
-    
-      
-      
-      
-      
-        
-      
-      
-      
-        
-      
-      
-      
-      
-      
-      
-      
-      
-      
-      
-        
-        
-          
-        
-      
-      
-      
-      <a href="products/gana-allahom-barik-hatha-albayt/index.html" class="ab-pgrid-card ab-reveal ab-observed" style="animation-delay: 0.04s">
-        
-        <div class="ab-pgrid-badge-stack">
-          
-            
-            <span class="ab-pgrid-badge ab-sale-badge">-37%</span>
-          
-          
-        </div>
-        
-
-        <div class="ab-pgrid-media">
-          <img class="ab-pgrid-img-primary" src="_ext/easyorders.fra1.digitaloceanspaces.com/1787239901861829803.jpg" alt="تابلوه جَنَّة – «اللهم بارك هذا البيت»" loading="lazy">
-          
-            <img class="ab-pgrid-img-hover" src="_ext/easyorders.fra1.digitaloceanspaces.com/1787239901878866012.jpg" alt="تابلوه جَنَّة – «اللهم بارك هذا البيت»" loading="lazy">
-          
-          
-          <button class="ab-pgrid-add-btn" type="button" aria-label="Add to cart" onclick="event.preventDefault();event.stopPropagation();this.dispatchEvent(new CustomEvent('quick-add',{bubbles:true,detail:{productId:'b655e26b-d21f-4586-aa59-199d475f8718'}}));"></button>
-          
-        </div>
-
-        <div class="ab-pgrid-info">
-          <p class="ab-pgrid-name">تابلوه جَنَّة – «اللهم بارك هذا البيت»</p>
-
-          <div class="ab-pgrid-price-row">
-            
-              <span class="ab-price-old">3,999 <span class="ab-currency" data-ab-currency-code="ج.م">ج.م</span></span>
-              <span class="ab-pgrid-price ab-price-sale">2,499 <span class="ab-currency" data-ab-currency-code="ج.م">ج.م</span></span>
-            
-          </div>
-
-          <div class="ab-pgrid-swatches" role="list" aria-label="Product variants">
-            
-          </div>
-        </div>
-      </a>
-    
-      
-      
-      
-      
-        
-      
-      
-      
-        
-      
-      
-      
-      
-      
-      
-      
-      
-      
-      
-        
-        
-          
-        
-      
-      
-      
-      <a href="products/fadl-allah-fariheen-bima-atahom/index.html" class="ab-pgrid-card ab-reveal ab-observed" style="animation-delay: 0.08s">
-        
-        <div class="ab-pgrid-badge-stack">
-          
-            
-            <span class="ab-pgrid-badge ab-sale-badge">-33%</span>
-          
-          
-        </div>
-        
-
-        <div class="ab-pgrid-media">
-          <img class="ab-pgrid-img-primary" src="_ext/easyorders.fra1.digitaloceanspaces.com/1785697905102392247.jpg" alt="تابلوه فضل الله – «فرحين بما آتاهم الله من فضله» بخط ذهبي" loading="lazy">
-          
-            <img class="ab-pgrid-img-hover" src="_ext/easyorders.fra1.digitaloceanspaces.com/1785697905102392247.jpg" alt="تابلوه فضل الله – «فرحين بما آتاهم الله من فضله» بخط ذهبي" loading="lazy">
-          
-          
-          <button class="ab-pgrid-add-btn" type="button" aria-label="Add to cart" onclick="event.preventDefault();event.stopPropagation();this.dispatchEvent(new CustomEvent('quick-add',{bubbles:true,detail:{productId:'8b4d6ba5-9ec6-44fe-8197-9f0e81da7ddc'}}));"></button>
-          
-        </div>
-
-        <div class="ab-pgrid-info">
-          <p class="ab-pgrid-name">تابلوه فضل الله – «فرحين بما آتاهم الله من فضله» بخط ذهبي</p>
-
-          <div class="ab-pgrid-price-row">
-            
-              <span class="ab-price-old">2,999 <span class="ab-currency" data-ab-currency-code="ج.م">ج.م</span></span>
-              <span class="ab-pgrid-price ab-price-sale">1,999 <span class="ab-currency" data-ab-currency-code="ج.م">ج.م</span></span>
-            
-          </div>
-
-          <div class="ab-pgrid-swatches" role="list" aria-label="Product variants">
-            
-          </div>
-        </div>
-      </a>
-    
-      
-      
-      
-      
-        
-      
-      
-      
-        
-      
-      
-      
-      
-      
-      
-      
-      
-      
-      
-        
-        
-          
-        
-      
-      
-      
-      <a href="products/waqar-asmaa-allah-alhosna/index.html" class="ab-pgrid-card ab-reveal ab-observed" style="animation-delay: 0.12s">
-        
-        <div class="ab-pgrid-badge-stack">
-          
-            
-            <span class="ab-pgrid-badge ab-sale-badge">-33%</span>
-          
-          
-        </div>
-        
-
-        <div class="ab-pgrid-media">
-          <img class="ab-pgrid-img-primary" src="_ext/easyorders.fra1.digitaloceanspaces.com/1785697920536421571.jpg" alt="تابلوه وَقار – أسماء الله الحسنى بتشطيب تون-أون-تون" loading="lazy">
-          
-            <img class="ab-pgrid-img-hover" src="_ext/easyorders.fra1.digitaloceanspaces.com/1785697920536421571.jpg" alt="تابلوه وَقار – أسماء الله الحسنى بتشطيب تون-أون-تون" loading="lazy">
-          
-          
-          <button class="ab-pgrid-add-btn" type="button" aria-label="Add to cart" onclick="event.preventDefault();event.stopPropagation();this.dispatchEvent(new CustomEvent('quick-add',{bubbles:true,detail:{productId:'8ab34644-d835-4add-8586-518e2336aa2d'}}));"></button>
-          
-        </div>
-
-        <div class="ab-pgrid-info">
-          <p class="ab-pgrid-name">تابلوه وَقار – أسماء الله الحسنى بتشطيب تون-أون-تون</p>
-
-          <div class="ab-pgrid-price-row">
-            
-              <span class="ab-price-old">2,999 <span class="ab-currency" data-ab-currency-code="ج.م">ج.م</span></span>
-              <span class="ab-pgrid-price ab-price-sale">1,999 <span class="ab-currency" data-ab-currency-code="ج.م">ج.م</span></span>
-            
-          </div>
-
-          <div class="ab-pgrid-swatches" role="list" aria-label="Product variants">
-            
-          </div>
-        </div>
-      </a>
-    
-      
-      
-      
-      
-        
-      
-      
-      
-        
-      
-      
-      
-      
-      
-      
-      
-      
-      
-      
-        
-        
-          
-        
-      
-      
-      
-      <a href="products/yaqoot-alhamdulillah-rab-al3alameen/index.html" class="ab-pgrid-card ab-reveal ab-observed" style="animation-delay: 0.16s">
-        
-        <div class="ab-pgrid-badge-stack">
-          
-            
-            <span class="ab-pgrid-badge ab-sale-badge">-33%</span>
-          
-          
-        </div>
-        
-
-        <div class="ab-pgrid-media">
-          <img class="ab-pgrid-img-primary" src="_ext/easyorders.fra1.digitaloceanspaces.com/1785697933363794001.jpg" alt="تابلوه يَاقوت – «الحمد لله رب العالمين» بخط ذهبي" loading="lazy">
-          
-            <img class="ab-pgrid-img-hover" src="_ext/easyorders.fra1.digitaloceanspaces.com/1785697933363794001.jpg" alt="تابلوه يَاقوت – «الحمد لله رب العالمين» بخط ذهبي" loading="lazy">
-          
-          
-          <button class="ab-pgrid-add-btn" type="button" aria-label="Add to cart" onclick="event.preventDefault();event.stopPropagation();this.dispatchEvent(new CustomEvent('quick-add',{bubbles:true,detail:{productId:'8689dbbb-653e-4b18-b5c9-403398e271da'}}));"></button>
-          
-        </div>
-
-        <div class="ab-pgrid-info">
-          <p class="ab-pgrid-name">تابلوه يَاقوت – «الحمد لله رب العالمين» بخط ذهبي</p>
-
-          <div class="ab-pgrid-price-row">
-            
-              <span class="ab-price-old">2,999 <span class="ab-currency" data-ab-currency-code="ج.م">ج.م</span></span>
-              <span class="ab-pgrid-price ab-price-sale">1,999 <span class="ab-currency" data-ab-currency-code="ج.م">ج.م</span></span>
-            
-          </div>
-
-          <div class="ab-pgrid-swatches" role="list" aria-label="Product variants">
-            
-          </div>
-        </div>
-      </a>
-    
-      
-      
-      
-      
-      
-      
-        
-      
-      
-      
-      
-      
-      
-      
-      
-      
-      
-        
-        
-          
-        
-      
-      
-      
-      <a href="products/sultan-rabbighfirli-waliwalidayya/index.html" class="ab-pgrid-card ab-reveal ab-observed" style="animation-delay: 0.2s">
-        
-        <div class="ab-pgrid-badge-stack">
-          
-            
-            <span class="ab-pgrid-badge ab-sale-badge">-33%</span>
-          
-          
-        </div>
-        
-
-        <div class="ab-pgrid-media">
-          <img class="ab-pgrid-img-primary" src="_ext/easyorders.fra1.digitaloceanspaces.com/1785776621547079985.jpg" alt="تابلوه سُلْطَان – «رب اغفر لي ولوالديّ»" loading="lazy">
-          
-            <img class="ab-pgrid-img-hover" src="_ext/easyorders.fra1.digitaloceanspaces.com/1785776626599161186.jpg" alt="تابلوه سُلْطَان – «رب اغفر لي ولوالديّ»" loading="lazy">
-          
-          
-          <button class="ab-pgrid-add-btn" type="button" aria-label="Add to cart" onclick="event.preventDefault();event.stopPropagation();this.dispatchEvent(new CustomEvent('quick-add',{bubbles:true,detail:{productId:'73f97c25-c58e-42f4-a7e9-ba2c5dd51bb0'}}));"></button>
-          
-        </div>
-
-        <div class="ab-pgrid-info">
-          <p class="ab-pgrid-name">تابلوه سُلْطَان – «رب اغفر لي ولوالديّ»</p>
-
-          <div class="ab-pgrid-price-row">
-            
-              <span class="ab-price-old">2,999 <span class="ab-currency" data-ab-currency-code="ج.م">ج.م</span></span>
-              <span class="ab-pgrid-price ab-price-sale">1,999 <span class="ab-currency" data-ab-currency-code="ج.م">ج.م</span></span>
-            
-          </div>
-
-          <div class="ab-pgrid-swatches" role="list" aria-label="Product variants">
-            
-          </div>
-        </div>
-      </a>
-    
-      
-      
-      
-      
-      
-      
-        
-      
-      
-      
-        
-      
-      
-      
-      
-      
-      
-      
-      
-        
-        
-          
-        
-      
-      
-      
-      <a href="products/maqam-elrezq-fariheen-bima-atahom/index.html" class="ab-pgrid-card ab-reveal ab-observed" style="animation-delay: 0.24s">
-        
-        <div class="ab-pgrid-badge-stack">
-          
-            
-            <span class="ab-pgrid-badge ab-sale-badge">-17%</span>
-          
-          
-        </div>
-        
-
-        <div class="ab-pgrid-media">
-          <img class="ab-pgrid-img-primary" src="_ext/easyorders.fra1.digitaloceanspaces.com/1785697977822588108.jpg" alt="تابلوه مَقَام الرزق – «فرحين بما آتاهم الله من فضله»" loading="lazy">
-          
-            <img class="ab-pgrid-img-hover" src="_ext/easyorders.fra1.digitaloceanspaces.com/1785697977822060677.jpg" alt="تابلوه مَقَام الرزق – «فرحين بما آتاهم الله من فضله»" loading="lazy">
-          
-          
-          <button class="ab-pgrid-add-btn" type="button" aria-label="Add to cart" onclick="event.preventDefault();event.stopPropagation();this.dispatchEvent(new CustomEvent('quick-add',{bubbles:true,detail:{productId:'3b6d4973-c9ff-4ab4-abfd-79c903008cc3'}}));"></button>
-          
-        </div>
-
-        <div class="ab-pgrid-info">
-          <p class="ab-pgrid-name">تابلوه مَقَام الرزق – «فرحين بما آتاهم الله من فضله»</p>
-
-          <div class="ab-pgrid-price-row">
-            
-              <span class="ab-price-old">1,699 <span class="ab-currency" data-ab-currency-code="ج.م">ج.م</span></span>
-              <span class="ab-pgrid-price ab-price-sale">1,399 <span class="ab-currency" data-ab-currency-code="ج.م">ج.م</span></span>
-            
-          </div>
-
-          <div class="ab-pgrid-swatches" role="list" aria-label="Product variants">
-            
-              
-                <span class="ab-pgrid-swatch" role="listitem" style="background: #000000" title="اسود"></span>
-              
-                <span class="ab-pgrid-swatch" role="listitem" style="background: #000000" title="بني"></span>
-              
-            
-          </div>
-        </div>
-      </a>
-    
-  </div>
-
-  
-</section>
-</div></div></div></main><div><footer class="ab-footer">
-  <div class="ab-footer-inner">
-    
-    <div class="ab-footer-columns">
-      
-        <div class="ab-footer-col">
-          <h4 class="ab-footer-heading">تسوق</h4>
-          <ul class="ab-footer-links">
-            
-              <li><a href="collections/new-arrivals/index.html">وصل حديثاً</a></li>
-            
-              <li><a href="collections/tamanina-tooleya/index.html">تابلوهات الطمأنينة</a></li>
-            
-              <li><a href="collections/sa3ada-ardeya/index.html">تابلوهات السعادة</a></li>
-            
-              <li><a href="collections/sakina/index.html">تابلوهات السكينة</a></li>
-            
-              <li><a href="collections/ayat-quran/index.html">تابلوهات آيات وقرآن الفاخرة</a></li>
-            
-              <li><a href="collections/moled-nabawy/index.html">دعوة تستقبل بيها ضيوفك</a></li>
-            
-          </ul>
-        </div>
-      
-
-      
-        <div class="ab-footer-col">
-          <h4 class="ab-footer-heading">الصفحات</h4>
-          <ul class="ab-footer-links">
-            
-              <li><a href="pages/contact-us/index.html">تواصل معنا</a></li>
-            
-              <li><a href="pages/privacy-policy/index.html">سياسات الخصوصية</a></li>
-            
-              <li><a href="pages/terms-and-conditions/index.html">شروط الاستخدام</a></li>
-            
-              <li><a href="pages/refund-policy/index.html">سياسة الاستبدال و الاسترجاع</a></li>
-            
-              <li><a href="pages/shipping-policy/index.html">سياسة الشحن</a></li>
-            
-          </ul>
-        </div>
-      
-    </div>
-
-    
-    <div class="ab-footer-subscribe-section">
-      <h4 class="ab-footer-heading">
-        
-          اعرف أول واحد عن القطع الجديدة
-        
-      </h4>
-      
-        <p class="ab-footer-subscribe-desc" style="margin-bottom: 10px; font-size: 14px; opacity: 0.8;">عروض وتصاميم جديدة قبل ما تنزل للكل</p>
-      
-      <form class="ab-footer-subscribe-form" novalidate="" onsubmit="event.preventDefault(); var input = this.elements.email; var errorEl = this.querySelector('.ab-footer-email-error'); if (!input || !input.checkValidity()) { if (errorEl) { errorEl.textContent = 'email address'; errorEl.style.display = 'block'; } if (input) input.focus(); return; } if (errorEl) { errorEl.textContent = ''; errorEl.style.display = 'none'; } var email = input.value ? String(input.value).trim() : ''; this.dispatchEvent(new CustomEvent('footer-subscribe', { bubbles: true, detail: { email: email } })); this.reset();">
-        <div class="ab-footer-input-wrapper">
-          <input type="email" name="email" class="ab-footer-subscribe-input" placeholder="البريد الإلكتروني" data-ar-placeholder="البريد الإلكتروني" required="" oninput="var e = this.form &amp;&amp; this.form.querySelector('.ab-footer-email-error'); if (e) { e.textContent = ''; e.style.display = 'none'; }" data-i18n-default-placeholder="Email Address">
-          <button type="submit" class="ab-footer-subscribe-btn">
-              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false" aria-hidden="true" class="email-signup__button-icon">
-                <path d="M3.5 10H16.5M12.5 6L16.5 10L12.5 14" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"></path>
-              </svg>
-          </button>
-        </div>
-        <small class="ab-footer-email-error" aria-live="polite"></small>
-      </form>
-    </div>
-    
-
-    
-
-    
-    <div class="ab-footer-brand-section">
-      <a href="index.html" class="ab-footer-logo">
-        
-          <img src="_ext/files.easy-orders.net/1785590211820727500.png" alt="JAMILLASTORE | تابلوهات مودرن وديكور حائط لكل بيت">
-        
-      </a>
-
-      
-        <div class="ab-footer-social">
-          <div class="ab-footer-social-icons">
-            
-              <a href="https://www.instagram.com/jamillastore9/" target="_blank" rel="noreferrer" aria-label="Instagram">
-                <span class="ab-footer-social-img" style="-webkit-mask-image:url(_ext/files.easy-orders.net/1772931768536101390social-instagram.svg);mask-image:url(_ext/files.easy-orders.net/1772931768536101390social-instagram.svg)"></span>
-              </a>
-            
-              <a href="https://www.facebook.com/profile.php?id=61581827757163" target="_blank" rel="noreferrer" aria-label="Facebook">
-                <span class="ab-footer-social-img" style="-webkit-mask-image:url(_ext/files.easy-orders.net/1772931768518207801social-facebook.svg);mask-image:url(_ext/files.easy-orders.net/1772931768518207801social-facebook.svg)"></span>
-              </a>
-            
-              <a href="https://www.tiktok.com/@jamilla_store" target="_blank" rel="noreferrer" aria-label="TikTok">
-                <span class="ab-footer-social-img" style="-webkit-mask-image:url(_ext/files.easy-orders.net/1772931768549267451social-tiktok.svg);mask-image:url(_ext/files.easy-orders.net/1772931768549267451social-tiktok.svg)"></span>
-              </a>
-            
-          </div>
-        </div>
-      
-    </div>
-    
-
-    <div class="ab-footer-bottom">
-      <p class="ab-footer-copy">© 2026 JAMILLASTORE | تابلوهات مودرن وديكور حائط لكل بيت. جميع الحقوق محفوظة</p>
-       
-      
-        <div class="ab-footer-payment">
-          <img src="_ext/files.easy-orders.net/1779706615785801969.png" alt="Accepted payment methods">
-        </div>
-      
-
-      
-        <p class="ab-footer-powered">Powered by <a href="https://www.easy-orders.net" target="_blank" rel="noreferrer">easyorders</a></p>
-      
-    </div>
-
-  </div>
-</footer></div></div><img alt="" src="https://flles.easy-orders.net/images/logo.webp?width=10.4635&amp;height=10.7986" style="width: 1px; height: 1px;"></div><script id="__NEXT_DATA__" type="application/json">{"props":{"pageProps":{"appSettings":{"id":"3da1276f-4795-4b2b-a302-fc1cfa989301","name":"jamillastore1","title":"JAMILLASTORE | تابلوهات مودرن وديكور حائط لكل بيت","font":"Cairo","primary_color":"#151E21","secondary_color":"#000000","logo":"_ext/files.easy-orders.net/1785590211820727500.png","icon":"_ext/files.easy-orders.net/1785590233354391028.png","shipping_cost":0,"currency_symbol":"ج.م","top_header_text":"شحن مجاني لكل المحافظات | الدفع عند الاستلام | تصنيع يدوي بالكامل","fb_pixel":"4158025454456454","tiktok_pixel":"DAGR6ARC77U3EU7G7DA0","snap_pixel":"","ga":"","is_active":true,"header_code":"\u003cstyle\u003e\n/* ============================================================\n   باليتة وتصليحات جميلة — BRAND.md\n   محطوطة هنا (كود الهيد) بأولوية أعلى عشان تكسب كتلة :root\n   القديمة اللي في بلوك «اعلي الـ header» واللي بتعرّف كل\n   المتغيرات بـ!important بألوان قديمة (#1F3D33 / #F7F2E9 / #C9A227).\n   ============================================================ */\n\n/* ---- الباليتة: html:root أعلى تخصيصاً من :root لوحدها ---- */\nhtml:root{\n  --brand-dark:#151E21; --brand-gold:#D3A24A; --brand-cream:#E9E1D3;\n  --brand-surface:#F5F4F2; --brand-muted:#5F6A6E; --brand-border:#E5E0D8;\n  --body-bg:#F5F4F2 !important; --body-text:#151E21 !important;\n  --hd-bg:#FFFFFF !important; --hd-text:#151E21 !important;\n  --ann-bg:#151E21 !important; --ann-text:#E9E1D3 !important;\n  --ft-bg:#151E21 !important; --ft-text:#E9E1D3 !important;\n  --buy-btn-bg:#151E21 !important; --buy-btn-text:#E9E1D3 !important; --buy-btn-border:#151E21 !important;\n  --crt-btn-bg:#FFFFFF !important; --crt-btn-text:#151E21 !important; --crt-btn-border:#E5E0D8 !important;\n  --product-name-text:#151E21 !important; --product-price-text:#5F6A6E !important; --product-sale-price-text:#151E21 !important;\n  --input-bg:#FFFFFF !important; --input-text:#151E21 !important; --input-border:#E5E0D8 !important;\n  --checkout-form-bg:#FFFFFF !important; --checkout-heading-text:#151E21 !important;\n  --home-logo-filter: none !important;\n}\n\n/* ---- خلفية الصفحة كريمي ---- */\nhtml body{ background:#F5F4F2 !important; }\n\n/* ---- الهيدر ---- */\nhtml .ab-header{ background:#FFFFFF !important; border-bottom:1px solid #E5E0D8 !important; }\nhtml .ab-header, html .ab-header a, html .ab-nav a,\nhtml .ab-icon-btn, html .ab-hamburger, html .ab-cart-count{ color:#151E21 !important; }\n\n/* ---- اللوجو: بدون فلتر أبيض + مقاس ثابت ---- */\nhtml .ab-theme.is-homepage:not(.scrolled) .ab-header .ab-logo img,\nhtml.ab-route-home .ab-theme:not(.scrolled) .ab-header .ab-logo img,\nhtml body.is-home .ab-theme:not(.scrolled) .ab-header .ab-logo img,\nhtml .ab-header .ab-logo img{ filter:none !important; -webkit-filter:none !important; }\nhtml .ab-header .ab-logo{ flex:0 0 auto !important; display:flex !important; align-items:center !important; }\nhtml .ab-header .ab-logo img{ height:42px !important; max-height:42px !important; width:auto !important; object-fit:contain !important; }\n@media (max-width:768px){ html .ab-header .ab-logo img{ height:44px !important; max-height:44px !important; } }\n\n/* ---- لوجو الفوتر الذهبي ---- */\nhtml .ab-footer-logo img{\n  content:url('_ext/files.easy-orders.net/1785590606274743980.png') !important;\n  height:44px !important; width:auto !important; object-fit:contain !important;\n}\n\n/* ---- 1) أيقونات الهيدر كانت بيضا على هيدر أبيض ---- */\nhtml .ab-header .ab-icon-btn::before, html .ab-header .ab-hamburger::before,\nhtml .ab-header .cart-btn::before, html .ab-header .search-btn::before{\n  background-color:#151E21 !important; width:20px !important; height:20px !important;\n}\n\n/* ---- تفاصيل المنيو ---- */\nhtml .ab-nav a{ font-size:13px !important; font-weight:400 !important; letter-spacing:.06em !important; opacity:.82; transition:opacity .2s ease !important; }\nhtml .ab-nav a:hover{ opacity:1 !important; }\nhtml .ab-announce{ font-size:11px !important; letter-spacing:.06em !important; }\n\n/* ---- 2) منيو الموبايل: بيفتح بس visibility بيفضل hidden ---- */\nhtml .ab-mobile-menu.ab-open, html .ab-mobile-menu.ab-open *{ visibility:visible !important; }\nhtml .ab-mobile-overlay.ab-open{ visibility:visible !important; }\nhtml .ab-mobile-menu.ab-open a{ color:#151E21 !important; }\n\n/* ---- 3) أيقونات كانت width:0 جوه الفلكس ---- */\nhtml .ab-footer-subscribe-btn svg{ width:20px !important; height:20px !important; flex:0 0 20px !important; min-width:20px !important; }\nhtml .ab-fixed-buy-qty-btn{ width:34px !important; height:34px !important; flex:0 0 34px !important; min-width:34px !important; }\n\n/* ---- 4) شيل Powered by ---- */\nhtml .ab-footer-powered{ display:none !important; }\n\n/* ---- 5) زرار إضافة السلة على الكروت ---- */\nhtml .ab-plist-add-btn, html .ab-pgrid-add-btn, html .ab-featured-add-btn{\n  display:flex !important; align-items:center !important; justify-content:center !important;\n  opacity:1 !important; visibility:visible !important;\n  width:40px !important; height:40px !important; min-width:40px !important;\n  padding:0 !important; border-radius:50% !important;\n  background:#FFFFFF !important; border:1px solid #E5E0D8 !important;\n  box-shadow:0 2px 10px rgba(21,30,33,.12) !important;\n  transition:background .2s ease, transform .2s ease !important;\n}\nhtml .ab-plist-add-btn::before, html .ab-pgrid-add-btn::before, html .ab-featured-add-btn::before{\n  background-color:#151E21 !important; width:19px !important; height:19px !important;\n}\nhtml .ab-plist-add-btn:hover, html .ab-pgrid-add-btn:hover, html .ab-featured-add-btn:hover{\n  background:#151E21 !important; transform:scale(1.06) !important;\n}\nhtml .ab-plist-add-btn:hover::before, html .ab-pgrid-add-btn:hover::before, html .ab-featured-add-btn:hover::before{\n  background-color:#E9E1D3 !important;\n}\n\n/* ---- باقي العناصر ---- */\nhtml .ab-featured-price, html .ab-price-sale{ color:#151E21 !important; }\nhtml .ab-price-old{ color:#5F6A6E !important; }\nhtml .ab-sale-badge, html .ab-featured-badge{ background:#D3A24A !important; color:#151E21 !important; }\nhtml .ab-featured-card, html .ab-pgrid-card, html .ab-plist-card{ background:#FFFFFF !important; border:1px solid #E5E0D8 !important; }\nhtml .ab-featured-card:hover{ border-color:#151E21 !important; box-shadow:0 4px 20px rgba(21,30,33,.10) !important; }\nhtml .ab-featured-hero{ background:#FFFFFF !important; }\nhtml .ab-featured-hero-cta{ background:#151E21 !important; color:#E9E1D3 !important; }\nhtml .content_container h2, html .content_container h3,\nhtml .ab-featured-products h2, html .ab-featured-products h3{ color:#151E21 !important; }\nhtml .content_container h2::after, html .content_container h3::after,\nhtml .ab-featured-products h2::after, html .ab-featured-products h3::after{ background:#D3A24A !important; }\nhtml input, html select, html textarea{ background:#FFFFFF !important; border:1px solid #E5E0D8 !important; color:#151E21 !important; }\nhtml input:focus, html select:focus, html textarea:focus{ border-color:#151E21 !important; box-shadow:0 0 0 2px rgba(21,30,33,.12) !important; }\nhtml button[type=\"submit\"]{ background:#151E21 !important; color:#E9E1D3 !important; }\nhtml .ab-footer-links a:hover{ color:#D3A24A !important; }\nhtml .ab-footer-subscribe-btn{ background:#D3A24A !important; color:#151E21 !important; }\nhtml .ab-comparison-title{ color:#151E21 !important; }\nhtml .ab-comp-handle-circle{ background:#D3A24A !important; }\nhtml .ab-comp-image-label{ background:rgba(21,30,33,.85) !important; color:#E9E1D3 !important; }\n\n/* perf 09-08-2026: reserve space (CLS) + cut main-thread work */\nhtml .ab-header .ab-logo img{ aspect-ratio:900/231 !important; }\nhtml .ab-comp-image img{ aspect-ratio:800/532; width:100%; height:auto; object-fit:cover; }\nimg[loading=\"lazy\"]:not([width]):not([height]){ aspect-ratio:1/1.2; height:auto; }\n.trust-promise img,.trust-promise svg{ width:52px; height:52px; object-fit:contain; flex:0 0 52px; }\n.ab-comparison-section,.eo-home-section.editorial-feature,.eo-home-section.custom-static-promo{ content-visibility:auto; contain-intrinsic-size:auto 600px; }\n@media (prefers-reduced-motion:reduce){ *,*::before,*::after{ animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; } }\n\u003c/style\u003e","theme":"pearl","lang":"ar","meta_description":"تابلوهات وديكور حائط بتصميمات مودرن — إسلامي، طبيعة، أطفال، أبستراكت وأطقم جاليري وول. خامة خشب وقماش عالي الجودة، شحن مجاني لكل المحافظات، والدفع عند الاستلام.","disable_auto_select_city":false,"disable_auto_select_variant":false,"max_order_items":0,"is_custom_theme":true,"is_description_in_details":true,"is_breadcrumbs_in_details":false},"currencyId":"81685j682v1d78v09816f36j3162x87vf5223f9v225355486112f115780d7z8z","hasError":false,"themeSettings":{"is_custom_theme":true,"header_html":"\u003cscript\u003e\r\n  (function () {\r\n    var path = window.location.pathname.replace(/\\/+$/, \"\");\r\n    var isHomeRoute = path === \"\" || /^\\/[a-z]{2}$/.test(path);\r\n    if (isHomeRoute) document.documentElement.classList.add(\"ab-route-home\");\r\n    else document.documentElement.classList.remove(\"ab-route-home\");\r\n  })();\r\n\u003c/script\u003e\r\n\u003cdiv class=\"ab-theme\"\u003e\r\n  \r\n  \r\n  \r\n  \r\n  \r\n  \r\n  \u003cscript\u003e\r\n  (function () {\r\n    try {\r\n      window.__AB_CART_UPSELL__ = {\r\n        enabled: true,\r\n        title: \"You may also like\",\r\n        titleAr: \"قد يعجبك أيضاً\",\r\n        ids: \"\"\r\n      };\r\n    } catch (e) {}\r\n  })();\r\n  \u003c/script\u003e\r\n  \r\n  \r\n  \u003cstyle\u003e\r\n    :root {\r\n      --logo-height-desktop: 47px;\r\n      --logo-height-mobile: 20px;\r\n      --home-logo-filter: brightness(0) invert(1);\r\n      --header-height-desktop: 66px;\r\n      --header-height-mobile: 60px;\r\n      --product-badge-bg: #cd1515;\r\n      --product-badge-text: #fff;\r\n      --price-size-mobile: 12px;\r\n      --price-size-desktop: 14px;\r\n      --name-product-size-mobile: 12px;\r\n      --name-product-size-desktop: 16px;\r\n      \r\n      --section-heading-font: inherit;\r\n      \r\n    }\r\n    @media (min-width: 980px) {\r\n      html.ab-nav-pending .header-col-left .ab-nav {\r\n        opacity: 0;\r\n        pointer-events: none;\r\n      }\r\n    }\r\n  \u003c/style\u003e\r\n  \r\n  \u003cstyle\u003e\r\n    .ab-theme.is-homepage:not(.scrolled) .ab-header,\r\n    html.ab-route-home .ab-theme:not(.scrolled) .ab-header,\r\n    body.is-home .ab-theme:not(.scrolled) .ab-header {\r\n     --hd-text: #fff;\r\n    }\r\n    .ab-theme.is-homepage:not(.scrolled) .ab-header .ab-logo img,\r\n    html.ab-route-home .ab-theme:not(.scrolled) .ab-header .ab-logo img,\r\n    body.is-home .ab-theme:not(.scrolled) .ab-header .ab-logo img {\r\n      filter: var(--home-logo-filter, brightness(0) invert(1));\r\n    }\r\n    .ab-theme.is-homepage:not(.scrolled) .ab-header .ab-cart-count,\r\n    html.ab-route-home .ab-theme:not(.scrolled) .ab-header .ab-cart-count,\r\n    body.is-home .ab-theme:not(.scrolled) .ab-header .ab-cart-count {\r\n      filter: none !important;\r\n      background: #ffffff !important;\r\n      color: #000000 !important;\r\n      border-color: #ffffff !important;\r\n    }\r\n  \u003c/style\u003e\r\n  \r\n   \r\n    \u003cdiv class=\"ab-announce\"\u003eشحن مجاني لكل المحافظات | الدفع عند الاستلام | تصنيع يدوي بالكامل\u003c/div\u003e\r\n  \r\n\r\n  \u003cheader id=\"eo-header\" class=\"ab-header\"\u003e\r\n    \u003cdiv class=\"ab-header-inner\"\u003e\r\n\r\n      \u003cdiv class=\"header-col-left\"\u003e\r\n        \u003cscript\u003edocument.documentElement.classList.add(\"ab-nav-pending\");\u003c/script\u003e\r\n        \u003cbutton id=\"eo-menu-btn\" class=\"ab-hamburger\" aria-label=\"Menu\"\u003e\r\n\u003csvg width=\"14\" height=\"14\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"\u003e\r\n  \u003cpath d=\"M1 3.5H13\" stroke=\"currentColor\" stroke-width='1' stroke-linecap=\"round\"\u003e\u003c/path\u003e\r\n  \u003cpath d=\"M1 10.5H13\" stroke=\"currentColor\" stroke-width='1' stroke-linecap=\"round\"\u003e\u003c/path\u003e\r\n\u003c/svg\u003e        \u003c/button\u003e\r\n        \u003ca href=\"/search\" class=\"ab-icon-btn search-btn ab-mobile-search\" aria-label=\"Search\"\u003e\u003c/a\u003e\r\n        \u003cnav class=\"ab-nav\"\u003e\r\n          \u003ca href=\"/\" data-ar=\"الرئيسية\"\u003eHome\u003c/a\u003e\r\n          \r\n            \r\n              \u003ca href=\"/collections/new-arrivals\"\u003eوصل حديثاً\u003c/a\u003e\r\n            \r\n          \r\n            \r\n              \u003ca href=\"/collections/tamanina-tooleya\"\u003eتابلوهات الطمأنينة\u003c/a\u003e\r\n            \r\n          \r\n            \r\n              \u003ca href=\"/collections/sa3ada-ardeya\"\u003eتابلوهات السعادة\u003c/a\u003e\r\n            \r\n          \r\n            \r\n              \u003ca href=\"/collections/sakina\"\u003eتابلوهات السكينة\u003c/a\u003e\r\n            \r\n          \r\n            \r\n              \u003ca href=\"/collections/ayat-quran\"\u003eتابلوهات آيات وقرآن الفاخرة\u003c/a\u003e\r\n            \r\n          \r\n            \r\n              \u003ca href=\"/collections/moled-nabawy\"\u003eدعوة تستقبل بيها ضيوفك\u003c/a\u003e\r\n            \r\n          \r\n        \u003c/nav\u003e\r\n      \u003c/div\u003e\r\n\r\n      \u003cdiv class=\"header-col-center\"\u003e\r\n        \u003ca href=\"/\" class=\"ab-logo\"\u003e\r\n          \u003cimg src=\"_ext/files.easy-orders.net/1785590211820727500.png\" alt=\"JAMILLASTORE | تابلوهات مودرن وديكور حائط لكل بيت\" /\u003e\r\n        \u003c/a\u003e\r\n      \u003c/div\u003e\r\n\r\n      \u003cdiv class=\"header-col-right\"\u003e\r\n        \u003cbutton type=\"button\" id=\"header-lang-btn\" class=\"ab-icon-btn lang-btn\" aria-label=\"Change Language\" hidden onclick=\"this.dispatchEvent(new CustomEvent('lang-click',{bubbles:true,detail:{anchor:this}}))\"\u003e\u003c/button\u003e\r\n\r\n        \u003ca href=\"/search\" class=\"ab-icon-btn search-btn ab-mobile-search\" aria-label=\"Search\"\u003e\u003c/a\u003e\r\n\r\n         \r\n\r\n        \u003cbutton type=\"button\" class=\"ab-icon-btn cart-btn\" aria-label=\"Cart\" onclick=\"this.dispatchEvent(new CustomEvent('cart-click',{bubbles:true}))\"\u003e\r\n          \u003cspan id=\"header-cart-count\" class=\"ab-cart-count\" data-count-kind=\"cart\" hidden\u003e0\u003c/span\u003e\r\n        \u003c/button\u003e\r\n        \r\n      \u003c/div\u003e\r\n\r\n    \u003c/div\u003e\r\n  \u003c/header\u003e\r\n\r\n  \u003cdiv id=\"eo-mobile-overlay\" class=\"ab-mobile-overlay\"\u003e\u003c/div\u003e\r\n  \u003cdiv id=\"eo-mobile-menu\" class=\"ab-mobile-menu\"\u003e\r\n    \u003cdiv class=\"ab-mobile-menu-header\"\u003e\r\n      \u003cbutton id=\"eo-mobile-close\" class=\"ab-mobile-close\" aria-label=\"Close menu\"\u003e\u003c/button\u003e\r\n      \u003ca href=\"/\" class=\"ab-logo\"\u003e\r\n        \u003cimg src=\"_ext/files.easy-orders.net/1785590211820727500.png\" alt=\"JAMILLASTORE | تابلوهات مودرن وديكور حائط لكل بيت\" /\u003e\r\n      \u003c/a\u003e\r\n    \u003c/div\u003e\r\n    \u003cnav class=\"ab-mobile-nav\"\u003e\r\n      \u003ca href=\"/\"\u003e\u003cspan data-ar=\"الرئيسية\"\u003eHome\u003c/span\u003e\u003c/a\u003e\r\n      \r\n        \r\n          \u003ca href=\"/collections/new-arrivals\"\u003e\u003cspan\u003eوصل حديثاً\u003c/span\u003e\u003c/a\u003e\r\n        \r\n      \r\n        \r\n          \u003ca href=\"/collections/tamanina-tooleya\"\u003e\u003cspan\u003eتابلوهات الطمأنينة\u003c/span\u003e\u003c/a\u003e\r\n        \r\n      \r\n        \r\n          \u003ca href=\"/collections/sa3ada-ardeya\"\u003e\u003cspan\u003eتابلوهات السعادة\u003c/span\u003e\u003c/a\u003e\r\n        \r\n      \r\n        \r\n          \u003ca href=\"/collections/sakina\"\u003e\u003cspan\u003eتابلوهات السكينة\u003c/span\u003e\u003c/a\u003e\r\n        \r\n      \r\n        \r\n          \u003ca href=\"/collections/ayat-quran\"\u003e\u003cspan\u003eتابلوهات آيات وقرآن الفاخرة\u003c/span\u003e\u003c/a\u003e\r\n        \r\n      \r\n        \r\n          \u003ca href=\"/collections/moled-nabawy\"\u003e\u003cspan\u003eدعوة تستقبل بيها ضيوفك\u003c/span\u003e\u003c/a\u003e\r\n        \r\n      \r\n    \u003c/nav\u003e\r\n    \u003cdiv class=\"ab-mobile-nav-footer\"\u003e\r\n      \u003cbutton type=\"button\" id=\"header-lang-mobile\" class=\"ab-mobile-account-link ab-mobile-account-link--lang lang-btn\" aria-label=\"Change Language\" data-ar-label=\"تغيير اللغة\" hidden\u003e\r\n        \u003csvg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"\u003e\r\n          \u003cpath d=\"m5 8 6 6\"\u003e\u003c/path\u003e\r\n          \u003cpath d=\"m4 14 6-6 2-3\"\u003e\u003c/path\u003e\r\n          \u003cpath d=\"M2 5h12\"\u003e\u003c/path\u003e\r\n          \u003cpath d=\"M7 2h1\"\u003e\u003c/path\u003e\r\n          \u003cpath d=\"m22 22-5-10-5 10\"\u003e\u003c/path\u003e\r\n          \u003cpath d=\"M14 18h6\"\u003e\u003c/path\u003e\r\n        \u003c/svg\u003e\r\n        \u003cspan data-ar=\"تغيير اللغة\" data-fr=\"Changer de langue\" data-es=\"Cambiar idioma\" data-it=\"Cambia lingua\" data-de=\"Sprache ändern\"\u003eChange Language\u003c/span\u003e\r\n      \u003c/button\u003e\r\n    \u003c/div\u003e\r\n  \u003c/div\u003e\r\n\u003c/div\u003e\r\n\u003clink rel=\"preconnect\" href=\"https://fonts.googleapis.com\"\u003e\r\n\u003clink rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin\u003e\r\n","theme_style":"_ext/files.easy-orders.net/1796131131796981679style.css","theme_script":"_ext/files.easy-orders.net/1796131131941344975script.js","palette":{"ft_bg":"","hd_bg":"#FFFFFF","ann_bg":"#151E21","body_bg":"#FFFFFF","ft_text":"","hd_text":"#151E21","ann_text":"#E9E1D3","input_bg":"#FFFFFF","body_text":"#151E21","buy_btn_bg":"#151E21","crt_btn_bg":"#FFFFFF","input_text":"#151E21","buy_btn_text":"#E9E1D3","crt_btn_text":"#151E21","input_border":"#E5E0D8","buy_btn_border":"#151E21","crt_btn_border":"#E5E0D8","checkout_form_bg":"#F5F4F2","product_name_text":"#151E21","product_price_text":"#5F6A6E","checkout_heading_text":"#151E21","product_sale_price_text":"#151E21"},"theme_data":{"preloader_style":"logo_fade","product_badge_bg":"#cd1515","footer_show_brand":true,"preloader_enabled":false,"price_size_mobile":12,"logo_height_mobile":20,"price_size_desktop":14,"product_badge_text":"#fff","footer_show_payment":true,"logo_height_desktop":47,"section_heading_font":"","footer_show_subscribe":true,"home_header_white_text":true,"home_logo_white_filter":true,"footer_subscribe_heading":"اعرف أول واحد عن القطع الجديدة","name_product_size_mobile":12,"name_product_size_desktop":16,"announcement_bar_separator":"star","preloader_logo_white_filter":true,"footer_subscribe_description":"عروض وتصاميم جديدة قبل ما تنزل للكل"},"theme_config":{"footer":{"is_use_config":false},"header":{"is_use_config":false},"palette":{"ft_bg":"","hd_bg":"#FFFFFF","ann_bg":"#151E21","body_bg":"#FFFFFF","ft_text":"","hd_text":"#151E21","ann_text":"#E9E1D3","input_bg":"#FFFFFF","body_text":"#151E21","buy_btn_bg":"#151E21","crt_btn_bg":"#FFFFFF","input_text":"#151E21","buy_btn_text":"#E9E1D3","crt_btn_text":"#151E21","input_border":"#E5E0D8","buy_btn_border":"#151E21","crt_btn_border":"#E5E0D8","checkout_form_bg":"#F5F4F2","product_name_text":"#151E21","product_price_text":"#5F6A6E","checkout_heading_text":"#151E21","product_sale_price_text":"#151E21"},"theme_data":{"preloader_style":"logo_fade","product_badge_bg":"#cd1515","footer_show_brand":true,"preloader_enabled":false,"price_size_mobile":12,"logo_height_mobile":20,"price_size_desktop":14,"product_badge_text":"#fff","footer_show_payment":true,"logo_height_desktop":47,"section_heading_font":"","footer_show_subscribe":true,"home_header_white_text":true,"home_logo_white_filter":true,"footer_subscribe_heading":"اعرف أول واحد عن القطع الجديدة","name_product_size_mobile":12,"name_product_size_desktop":16,"announcement_bar_separator":"star","preloader_logo_white_filter":true,"footer_subscribe_description":"عروض وتصاميم جديدة قبل ما تنزل للكل"},"announcement_bar":{"is_use_config":false}},"is_description_in_details":true,"is_breadcrumbs_in_details":false},"localThemeUrl":"","category":{"id":"bf1e187d-c8a0-469a-a5da-9cd93cb32c5b","updated_at":"2026-08-08T23:00:02.421338Z","thumb":"_ext/easyorders.fra1.digitaloceanspaces.com/1786230000267659507.jpg","created_at":"2026-07-31T18:44:11.037896Z","name":"تابلوهات آيات وقرآن الفاخرة","store_id":"3da1276f-4795-4b2b-a302-fc1cfa989301","children":null,"slug":"ayat-quran","show_in_header":true,"products":null,"position":1,"content":"\u003cdiv dir=\"rtl\" style=\"font-family:Cairo,sans-serif;\"\u003e\n\u003cp style=\"font-size:16px;line-height:1.9;color:#3d4550;margin:0 0 12px;\"\u003eأفخم ما نصنعه. خلفية خشب محفورة حفر غائر بأسماء الله الحسنى وبالخط العربي، وفوقها الآية بارزة بعنصر مشغول بالإيد — نسيج عتيق، سجاد أصلي، أو بوكليه فرنسي — والكل جوّه إطار خشبي متين. قطعة بتلعب بالضوء والظل، مش صورة مطبوعة على قماش.\u003c/p\u003e\n\u003cdiv style=\"display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;\"\u003e\n\u003cspan style=\"background:#f2efe9;color:#2c333b;border-radius:999px;padding:7px 14px;font-size:14px;\"\u003eشحن مجاني لكل المحافظات\u003c/span\u003e\n\u003cspan style=\"background:#f2efe9;color:#2c333b;border-radius:999px;padding:7px 14px;font-size:14px;\"\u003eالدفع عند الاستلام\u003c/span\u003e\n\u003cspan style=\"background:#f2efe9;color:#2c333b;border-radius:999px;padding:7px 14px;font-size:14px;\"\u003eتصنيع يدوي بالكامل\u003c/span\u003e\n\u003cspan style=\"background:#f2efe9;color:#2c333b;border-radius:999px;padding:7px 14px;font-size:14px;\"\u003eضمان سنة كاملة\u003c/span\u003e\n\u003c/div\u003e\n\u003ctable style=\"width:100%;border-collapse:collapse;font-size:15px;\"\u003e\n\u003ctr style=\"background:#2c333b;color:#fff;\"\u003e\u003cth style=\"padding:10px;text-align:right;\"\u003eالمقاس\u003c/th\u003e\u003cth style=\"padding:10px;text-align:right;\"\u003eمناسب لإيه\u003c/th\u003e\u003cth style=\"padding:10px;text-align:right;\"\u003eالقطع\u003c/th\u003e\u003c/tr\u003e\n\u003ctr style=\"border-bottom:1px solid #e5e0d8;\"\u003e\u003ctd style=\"padding:10px;\"\u003e120×60\u003c/td\u003e\u003ctd style=\"padding:10px;\"\u003eحيطة عريضة جداً فوق كنبة كبيرة\u003c/td\u003e\u003ctd style=\"padding:10px;\"\u003eجنة\u003c/td\u003e\u003c/tr\u003e\n\u003ctr style=\"border-bottom:1px solid #e5e0d8;\"\u003e\u003ctd style=\"padding:10px;\"\u003e100×70\u003c/td\u003e\u003ctd style=\"padding:10px;\"\u003eالقطعة المحورية في الصالة\u003c/td\u003e\u003ctd style=\"padding:10px;\"\u003eسلطان · وقار · ياقوت · فضل الله\u003c/td\u003e\u003c/tr\u003e\n\u003ctr\u003e\u003ctd style=\"padding:10px;\"\u003e50×90\u003c/td\u003e\u003ctd style=\"padding:10px;\"\u003eحيطة ضيقة أو جنب الباب\u003c/td\u003e\u003ctd style=\"padding:10px;\"\u003eمقام الرزق\u003c/td\u003e\u003c/tr\u003e\n\u003c/table\u003e\n\u003c/div\u003e","is_advanced_content":true}},"__N_SSP":true},"page":"/collections/[id]","query":{"id":"ayat-quran"},"buildId":"v4.0.74","assetPrefix":"https://cdn.easy-orders.net","isFallback":false,"dynamicIds":[85319,27649],"gssp":true,"appGip":true,"scriptLoader":[]}</script><script src="_ext/files.easy-orders.net/1796131131941344975script.js" id="theme-script" data-nscript="afterInteractive"></script><next-route-announcer><p aria-live="assertive" id="__next-route-announcer__" role="alert" style="border: 0px; clip: rect(0px, 0px, 0px, 0px); height: 1px; margin: -1px; overflow: hidden; padding: 0px; position: absolute; width: 1px; white-space: nowrap; overflow-wrap: normal;"></p></next-route-announcer><div class="fixed z-50" id="change-language-dropdown" style="top: 0px; left: 0px; transform: translateX(-50%);"><div data-headlessui-state=""></div></div><script>/*sitegrab*/(function(){document.addEventListener('click',function(e){if(e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;var t=e.target;var a=t&&t.closest?t.closest('a[href]'):null;if(!a)return;if(a.target&&a.target!=='_self')return;if(a.hasAttribute('download'))return;var h=a.getAttribute('href');if(!h||h.charAt(0)==='#'||/^[a-zA-Z][a-zA-Z0-9+.-]*:/.test(h))return;e.preventDefault();e.stopPropagation();window.location.href=h;},true);})();</script></body><script>/*sitegrab offline forms*/(function(){
-var ORIGIN="https://www.jamilla-store.com",F=[{"action": "https://www.jamilla-store.com/collections/ayat-quran", "method": "get", "enctype": "application/x-www-form-urlencoded", "fields": [{"name": "email", "type": "email", "value": ""}]}],KEY="sitegrab_queue";
-function load(){try{return JSON.parse(localStorage.getItem(KEY)||"[]")}catch(e){return []}}
-function save(q){try{localStorage.setItem(KEY,JSON.stringify(q))}catch(e){}}
-function banner(){var q=load(),el=document.getElementById("sg-banner");
-if(!q.length){if(el)el.parentNode.removeChild(el);return;}
-if(!el){el=document.createElement("div");el.id="sg-banner";
-el.style.cssText="position:fixed;left:12px;bottom:12px;z-index:2147483647;background:#111;color:#fff;font:13px/1.45 system-ui,sans-serif;padding:10px 12px;border-radius:10px;max-width:340px;box-shadow:0 4px 18px rgba(0,0,0,.45)";
-document.body.appendChild(el);}
-el.innerHTML="";
-var t=document.createElement("div");
-t.textContent=q.length+" form saved offline, not sent yet / محفوظ ولم يُرسل";
-el.appendChild(t);
-var b=document.createElement("button");b.textContent="Send now / إرسال الآن";
-b.style.cssText="margin-top:8px;padding:6px 10px;border:0;border-radius:8px;background:#d4af37;color:#111;font-weight:600;cursor:pointer";
-b.onclick=send;el.appendChild(b);}
-function send(){var q=load();if(!q.length)return;var it=q[0],fd=new FormData();
-Object.keys(it.fields).forEach(function(k){fd.append(k,it.fields[k])});
-fetch(it.action,{method:(it.method||"post").toUpperCase(),body:fd}).then(function(r){
-if(!r.ok)throw new Error("HTTP "+r.status);q.shift();save(q);banner();if(q.length)send();
-}).catch(function(){alert("Could not send (the site may block cross-origin posts). It is still saved. / تعذر الإرسال، الطلب محفوظ.");});}
-function watch(f){f.addEventListener("submit",function(e){e.preventDefault();e.stopPropagation();
-var fields={},fd=new FormData(f);fd.forEach(function(v,k){fields[k]=(typeof v==="string"?v:"")});
-var a=f.getAttribute("action")||"";try{a=new URL(a,ORIGIN).href}catch(x){}
-var q=load();q.push({action:a,method:(f.getAttribute("method")||"post"),fields:fields,page:location.href,time:Date.now()});
-save(q);banner();},true);}
-function init(){var fs=document.querySelectorAll("form");for(var i=0;i<fs.length;i++)watch(fs[i]);banner();}
-if(document.readyState!=="loading")init();else document.addEventListener("DOMContentLoaded",init);})();</script></html>
+</table>
+</div></div><div class="w-full lg:-ms-9"><div class="category_section_header mb-7 flex items-center justify-between pt-3"><h1 class="text-2xl font-bold text-heading category_section_header_title inline-flex pb-1">تابلوهات آيات وقرآن الفاخرة</h1><div class="relative z-10 ms-2 lg:ms-0"><button class="text-heading flex items-center rounded-md border border-gray-300 px-4 py-2 text-sm font-semibold transition duration-200 ease-in-out text-start hover:bg-gray-200 focus:outline-none" id="headlessui-listbox-button-:R39kqk6:" type="button" aria-haspopup="listbox" aria-expanded="false" data-headlessui-state=""><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true" class="h-5 w-5 text-gray-400" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" d="M8 9l4-4 4 4m0 6l-4 4-4-4"></path></svg><span class="px-2.5">الأعلى تقييما</span></button></div></div><div class="w-full grid grid-cols-2 gap-x-3 gap-y-3 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 xl:gap-x-7 xl:gap-y-5 2xl:grid-cols-5 2xl:gap-y-8"><svg aria-labelledby="collection-product-0-aria" role="img" width="334" height="545" viewBox="0 0 334 545" class="w-full h-auto"><title id="collection-product-0-aria">Loading...</title><rect role="presentation" x="0" y="0" width="100%" height="100%" clip-path="url(#collection-product-0-diff)" style="fill:url(#collection-product-0-animated-diff)"></rect><defs><clipPath id="collection-product-0-diff"><rect x="15" y="453" rx="3" ry="3" width="180" height="8"></rect><rect x="15" y="482" rx="3" ry="3" width="280" height="6"></rect><rect x="15" y="515" rx="3" ry="3" width="80" height="8"></rect><rect x="0" y="0" rx="6" ry="6" width="334" height="430"></rect></clipPath><linearGradient id="collection-product-0-animated-diff"><stop offset="0%" stop-color="#f3f3f3" stop-opacity="1"><animate attributeName="offset" values="-2; -2; 1" keyTimes="0; 0.25; 1" dur="2s" repeatCount="indefinite"></animate></stop><stop offset="50%" stop-color="#ecebeb" stop-opacity="1"><animate attributeName="offset" values="-1; -1; 2" keyTimes="0; 0.25; 1" dur="2s" repeatCount="indefinite"></animate></stop><stop offset="100%" stop-color="#f3f3f3" stop-opacity="1"><animate attributeName="offset" values="0; 0; 3" keyTimes="0; 0.25; 1" dur="2s" repeatCount="indefinite"></animate></stop></linearGradient></defs></svg><svg aria-labelledby="collection-product-1-aria" role="img" width="334" height="545" viewBox="0 0 334 545" class="w-full h-auto"><title id="collection-product-1-aria">Loading...</title><rect role="presentation" x="0" y="0" width="100%" height="100%" clip-path="url(#collection-product-1-diff)" style="fill:url(#collection-product-1-animated-diff)"></rect><defs><clipPath id="collection-product-1-diff"><rect x="15" y="453" rx="3" ry="3" width="180" height="8"></rect><rect x="15" y="482" rx="3" ry="3" width="280" height="6"></rect><rect x="15" y="515" rx="3" ry="3" width="80" height="8"></rect><rect x="0" y="0" rx="6" ry="6" width="334" height="430"></rect></clipPath><linearGradient id="collection-product-1-animated-diff"><stop offset="0%" stop-color="#f3f3f3" stop-opacity="1"><animate attributeName="offset" values="-2; -2; 1" keyTimes="0; 0.25; 1" dur="2s" repeatCount="indefinite"></animate></stop><stop offset="50%" stop-color="#ecebeb" stop-opacity="1"><animate attributeName="offset" values="-1; -1; 2" keyTimes="0; 0.25; 1" dur="2s" repeatCount="indefinite"></animate></stop><stop offset="100%" stop-color="#f3f3f3" stop-opacity="1"><animate attributeName="offset" values="0; 0; 3" keyTimes="0; 0.25; 1" dur="2s" repeatCount="indefinite"></animate></stop></linearGradient></defs></svg><svg aria-labelledby="collection-product-2-aria" role="img" width="334" height="545" viewBox="0 0 334 545" class="w-full h-auto"><title id="collection-product-2-aria">Loading...</title><rect role="presentation" x="0" y="0" width="100%" height="100%" clip-path="url(#collection-product-2-diff)" style="fill:url(#collection-product-2-animated-diff)"></rect><defs><clipPath id="collection-product-2-diff"><rect x="15" y="453" rx="3" ry="3" width="180" height="8"></rect><rect x="15" y="482" rx="3" ry="3" width="280" height="6"></rect><rect x="15" y="515" rx="3" ry="3" width="80" height="8"></rect><rect x="0" y="0" rx="6" ry="6" width="334" height="430"></rect></clipPath><linearGradient id="collection-product-2-animated-diff"><stop offset="0%" stop-color="#f3f3f3" stop-opacity="1"><animate attributeName="offset" values="-2; -2; 1" keyTimes="0; 0.25; 1" dur="2s" repeatCount="indefinite"></animate></stop><stop offset="50%" stop-color="#ecebeb" stop-opacity="1"><animate attributeName="offset" values="-1; -1; 2" keyTimes="0; 0.25; 1" dur="2s" repeatCount="indefinite"></animate></stop><stop offset="100%" stop-color="#f3f3f3" stop-opacity="1"><animate attributeName="offset" values="0; 0; 3" keyTimes="0; 0.25; 1" dur="2s" repeatCount="indefinite"></animate></stop></linearGradient></defs></svg><svg aria-labelledby="collection-product-3-aria" role="img" width="334" height="545" viewBox="0 0 334 545" class="w-full h-auto"><title id="collection-product-3-aria">Loading...</title><rect role="presentation" x="0" y="0" width="100%" height="100%" clip-path="url(#collection-product-3-diff)" style="fill:url(#collection-product-3-animated-diff)"></rect><defs><clipPath id="collection-product-3-diff"><rect x="15" y="453" rx="3" ry="3" width="180" height="8"></rect><rect x="15" y="482" rx="3" ry="3" width="280" height="6"></rect><rect x="15" y="515" rx="3" ry="3" width="80" height="8"></rect><rect x="0" y="0" rx="6" ry="6" width="334" height="430"></rect></clipPath><linearGradient id="collection-product-3-animated-diff"><stop offset="0%" stop-color="#f3f3f3" stop-opacity="1"><animate attributeName="offset" values="-2; -2; 1" keyTimes="0; 0.25; 1" dur="2s" repeatCount="indefinite"></animate></stop><stop offset="50%" stop-color="#ecebeb" stop-opacity="1"><animate attributeName="offset" values="-1; -1; 2" keyTimes="0; 0.25; 1" dur="2s" repeatCount="indefinite"></animate></stop><stop offset="100%" stop-color="#f3f3f3" stop-opacity="1"><animate attributeName="offset" values="0; 0; 3" keyTimes="0; 0.25; 1" dur="2s" repeatCount="indefinite"></animate></stop></linearGradient></defs></svg><svg aria-labelledby="collection-product-4-aria" role="img" width="334" height="545" viewBox="0 0 334 545" class="w-full h-auto"><title id="collection-product-4-aria">Loading...</title><rect role="presentation" x="0" y="0" width="100%" height="100%" clip-path="url(#collection-product-4-diff)" style="fill:url(#collection-product-4-animated-diff)"></rect><defs><clipPath id="collection-product-4-diff"><rect x="15" y="453" rx="3" ry="3" width="180" height="8"></rect><rect x="15" y="482" rx="3" ry="3" width="280" height="6"></rect><rect x="15" y="515" rx="3" ry="3" width="80" height="8"></rect><rect x="0" y="0" rx="6" ry="6" width="334" height="430"></rect></clipPath><linearGradient id="collection-product-4-animated-diff"><stop offset="0%" stop-color="#f3f3f3" stop-opacity="1"><animate attributeName="offset" values="-2; -2; 1" keyTimes="0; 0.25; 1" dur="2s" repeatCount="indefinite"></animate></stop><stop offset="50%" stop-color="#ecebeb" stop-opacity="1"><animate attributeName="offset" values="-1; -1; 2" keyTimes="0; 0.25; 1" dur="2s" repeatCount="indefinite"></animate></stop><stop offset="100%" stop-color="#f3f3f3" stop-opacity="1"><animate attributeName="offset" values="0; 0; 3" keyTimes="0; 0.25; 1" dur="2s" repeatCount="indefinite"></animate></stop></linearGradient></defs></svg><svg aria-labelledby="collection-product-5-aria" role="img" width="334" height="545" viewBox="0 0 334 545" class="w-full h-auto"><title id="collection-product-5-aria">Loading...</title><rect role="presentation" x="0" y="0" width="100%" height="100%" clip-path="url(#collection-product-5-diff)" style="fill:url(#collection-product-5-animated-diff)"></rect><defs><clipPath id="collection-product-5-diff"><rect x="15" y="453" rx="3" ry="3" width="180" height="8"></rect><rect x="15" y="482" rx="3" ry="3" width="280" height="6"></rect><rect x="15" y="515" rx="3" ry="3" width="80" height="8"></rect><rect x="0" y="0" rx="6" ry="6" width="334" height="430"></rect></clipPath><linearGradient id="collection-product-5-animated-diff"><stop offset="0%" stop-color="#f3f3f3" stop-opacity="1"><animate attributeName="offset" values="-2; -2; 1" keyTimes="0; 0.25; 1" dur="2s" repeatCount="indefinite"></animate></stop><stop offset="50%" stop-color="#ecebeb" stop-opacity="1"><animate attributeName="offset" values="-1; -1; 2" keyTimes="0; 0.25; 1" dur="2s" repeatCount="indefinite"></animate></stop><stop offset="100%" stop-color="#f3f3f3" stop-opacity="1"><animate attributeName="offset" values="0; 0; 3" keyTimes="0; 0.25; 1" dur="2s" repeatCount="indefinite"></animate></stop></linearGradient></defs></svg><svg aria-labelledby="collection-product-6-aria" role="img" width="334" height="545" viewBox="0 0 334 545" class="w-full h-auto"><title id="collection-product-6-aria">Loading...</title><rect role="presentation" x="0" y="0" width="100%" height="100%" clip-path="url(#collection-product-6-diff)" style="fill:url(#collection-product-6-animated-diff)"></rect><defs><clipPath id="collection-product-6-diff"><rect x="15" y="453" rx="3" ry="3" width="180" height="8"></rect><rect x="15" y="482" rx="3" ry="3" width="280" height="6"></rect><rect x="15" y="515" rx="3" ry="3" width="80" height="8"></rect><rect x="0" y="0" rx="6" ry="6" width="334" height="430"></rect></clipPath><linearGradient id="collection-product-6-animated-diff"><stop offset="0%" stop-color="#f3f3f3" stop-opacity="1"><animate attributeName="offset" values="-2; -2; 1" keyTimes="0; 0.25; 1" dur="2s" repeatCount="indefinite"></animate></stop><stop offset="50%" stop-color="#ecebeb" stop-opacity="1"><animate attributeName="offset" values="-1; -1; 2" keyTimes="0; 0.25; 1" dur="2s" repeatCount="indefinite"></animate></stop><stop offset="100%" stop-color="#f3f3f3" stop-opacity="1"><animate attributeName="offset" values="0; 0; 3" keyTimes="0; 0.25; 1" dur="2s" repeatCount="indefinite"></animate></stop></linearGradient></defs></svg><svg aria-labelledby="collection-product-7-aria" role="img" width="334" height="545" viewBox="0 0 334 545" class="w-full h-auto"><title id="collection-product-7-aria">Loading...</title><rect role="presentation" x="0" y="0" width="100%" height="100%" clip-path="url(#collection-product-7-diff)" style="fill:url(#collection-product-7-animated-diff)"></rect><defs><clipPath id="collection-product-7-diff"><rect x="15" y="453" rx="3" ry="3" width="180" height="8"></rect><rect x="15" y="482" rx="3" ry="3" width="280" height="6"></rect><rect x="15" y="515" rx="3" ry="3" width="80" height="8"></rect><rect x="0" y="0" rx="6" ry="6" width="334" height="430"></rect></clipPath><linearGradient id="collection-product-7-animated-diff"><stop offset="0%" stop-color="#f3f3f3" stop-opacity="1"><animate attributeName="offset" values="-2; -2; 1" keyTimes="0; 0.25; 1" dur="2s" repeatCount="indefinite"></animate></stop><stop offset="50%" stop-color="#ecebeb" stop-opacity="1"><animate attributeName="offset" values="-1; -1; 2" keyTimes="0; 0.25; 1" dur="2s" repeatCount="indefinite"></animate></stop><stop offset="100%" stop-color="#f3f3f3" stop-opacity="1"><animate attributeName="offset" values="0; 0; 3" keyTimes="0; 0.25; 1" dur="2s" repeatCount="indefinite"></animate></stop></linearGradient></defs></svg><svg aria-labelledby="collection-product-8-aria" role="img" width="334" height="545" viewBox="0 0 334 545" class="w-full h-auto"><title id="collection-product-8-aria">Loading...</title><rect role="presentation" x="0" y="0" width="100%" height="100%" clip-path="url(#collection-product-8-diff)" style="fill:url(#collection-product-8-animated-diff)"></rect><defs><clipPath id="collection-product-8-diff"><rect x="15" y="453" rx="3" ry="3" width="180" height="8"></rect><rect x="15" y="482" rx="3" ry="3" width="280" height="6"></rect><rect x="15" y="515" rx="3" ry="3" width="80" height="8"></rect><rect x="0" y="0" rx="6" ry="6" width="334" height="430"></rect></clipPath><linearGradient id="collection-product-8-animated-diff"><stop offset="0%" stop-color="#f3f3f3" stop-opacity="1"><animate attributeName="offset" values="-2; -2; 1" keyTimes="0; 0.25; 1" dur="2s" repeatCount="indefinite"></animate></stop><stop offset="50%" stop-color="#ecebeb" stop-opacity="1"><animate attributeName="offset" values="-1; -1; 2" keyTimes="0; 0.25; 1" dur="2s" repeatCount="indefinite"></animate></stop><stop offset="100%" stop-color="#f3f3f3" stop-opacity="1"><animate attributeName="offset" values="0; 0; 3" keyTimes="0; 0.25; 1" dur="2s" repeatCount="indefinite"></animate></stop></linearGradient></defs></svg><svg aria-labelledby="collection-product-9-aria" role="img" width="334" height="545" viewBox="0 0 334 545" class="w-full h-auto"><title id="collection-product-9-aria">Loading...</title><rect role="presentation" x="0" y="0" width="100%" height="100%" clip-path="url(#collection-product-9-diff)" style="fill:url(#collection-product-9-animated-diff)"></rect><defs><clipPath id="collection-product-9-diff"><rect x="15" y="453" rx="3" ry="3" width="180" height="8"></rect><rect x="15" y="482" rx="3" ry="3" width="280" height="6"></rect><rect x="15" y="515" rx="3" ry="3" width="80" height="8"></rect><rect x="0" y="0" rx="6" ry="6" width="334" height="430"></rect></clipPath><linearGradient id="collection-product-9-animated-diff"><stop offset="0%" stop-color="#f3f3f3" stop-opacity="1"><animate attributeName="offset" values="-2; -2; 1" keyTimes="0; 0.25; 1" dur="2s" repeatCount="indefinite"></animate></stop><stop offset="50%" stop-color="#ecebeb" stop-opacity="1"><animate attributeName="offset" values="-1; -1; 2" keyTimes="0; 0.25; 1" dur="2s" repeatCount="indefinite"></animate></stop><stop offset="100%" stop-color="#f3f3f3" stop-opacity="1"><animate attributeName="offset" values="0; 0; 3" keyTimes="0; 0.25; 1" dur="2s" repeatCount="indefinite"></animate></stop></linearGradient></defs></svg></div></div></main></div></div><script id="__NEXT_DATA__" type="application/json">{"props":{"pageProps":{"appSettings":{"id":"3da1276f-4795-4b2b-a302-fc1cfa989301","name":"jamillastore1","title":"JAMILLASTORE | تابلوهات مودرن وديكور حائط لكل بيت","font":"Cairo","primary_color":"#151E21","secondary_color":"#000000","logo":"_ext/files.easy-orders.net/1785590211820727500.png","icon":"_ext/files.easy-orders.net/1785590233354391028.png","shipping_cost":0,"currency_symbol":"ج.م","top_header_text":"شحن مجاني لكل المحافظات | الدفع عند الاستلام | تصنيع يدوي بالكامل","fb_pixel":"4158025454456454","tiktok_pixel":"DAGR6ARC77U3EU7G7DA0","snap_pixel":"","ga":"","is_active":true,"header_code":"\u003cstyle\u003e\n/* ============================================================\n   باليتة وتصليحات جميلة — BRAND.md\n   محطوطة هنا (كود الهيد) بأولوية أعلى عشان تكسب كتلة :root\n   القديمة اللي في بلوك «اعلي الـ header» واللي بتعرّف كل\n   المتغيرات بـ!important بألوان قديمة (#1F3D33 / #F7F2E9 / #C9A227).\n   ============================================================ */\n\n/* ---- الباليتة: html:root أعلى تخصيصاً من :root لوحدها ---- */\nhtml:root{\n  --brand-dark:#151E21; --brand-gold:#D3A24A; --brand-cream:#E9E1D3;\n  --brand-surface:#F5F4F2; --brand-muted:#5F6A6E; --brand-border:#E5E0D8;\n  --body-bg:#F5F4F2 !important; --body-text:#151E21 !important;\n  --hd-bg:#FFFFFF !important; --hd-text:#151E21 !important;\n  --ann-bg:#151E21 !important; --ann-text:#E9E1D3 !important;\n  --ft-bg:#151E21 !important; --ft-text:#E9E1D3 !important;\n  --buy-btn-bg:#151E21 !important; --buy-btn-text:#E9E1D3 !important; --buy-btn-border:#151E21 !important;\n  --crt-btn-bg:#FFFFFF !important; --crt-btn-text:#151E21 !important; --crt-btn-border:#E5E0D8 !important;\n  --product-name-text:#151E21 !important; --product-price-text:#5F6A6E !important; --product-sale-price-text:#151E21 !important;\n  --input-bg:#FFFFFF !important; --input-text:#151E21 !important; --input-border:#E5E0D8 !important;\n  --checkout-form-bg:#FFFFFF !important; --checkout-heading-text:#151E21 !important;\n  --home-logo-filter: none !important;\n}\n\n/* ---- خلفية الصفحة كريمي ---- */\nhtml body{ background:#F5F4F2 !important; }\n\n/* ---- الهيدر ---- */\nhtml .ab-header{ background:#FFFFFF !important; border-bottom:1px solid #E5E0D8 !important; }\nhtml .ab-header, html .ab-header a, html .ab-nav a,\nhtml .ab-icon-btn, html .ab-hamburger, html .ab-cart-count{ color:#151E21 !important; }\n\n/* ---- اللوجو: بدون فلتر أبيض + مقاس ثابت ---- */\nhtml .ab-theme.is-homepage:not(.scrolled) .ab-header .ab-logo img,\nhtml.ab-route-home .ab-theme:not(.scrolled) .ab-header .ab-logo img,\nhtml body.is-home .ab-theme:not(.scrolled) .ab-header .ab-logo img,\nhtml .ab-header .ab-logo img{ filter:none !important; -webkit-filter:none !important; }\nhtml .ab-header .ab-logo{ flex:0 0 auto !important; display:flex !important; align-items:center !important; }\nhtml .ab-header .ab-logo img{ height:42px !important; max-height:42px !important; width:auto !important; object-fit:contain !important; }\n@media (max-width:768px){ html .ab-header .ab-logo img{ height:44px !important; max-height:44px !important; } }\n\n/* ---- لوجو الفوتر الذهبي ---- */\nhtml .ab-footer-logo img{\n  content:url('_ext/files.easy-orders.net/1785590606274743980.png') !important;\n  height:44px !important; width:auto !important; object-fit:contain !important;\n}\n\n/* ---- 1) أيقونات الهيدر كانت بيضا على هيدر أبيض ---- */\nhtml .ab-header .ab-icon-btn::before, html .ab-header .ab-hamburger::before,\nhtml .ab-header .cart-btn::before, html .ab-header .search-btn::before{\n  background-color:#151E21 !important; width:20px !important; height:20px !important;\n}\n\n/* ---- تفاصيل المنيو ---- */\nhtml .ab-nav a{ font-size:13px !important; font-weight:400 !important; letter-spacing:.06em !important; opacity:.82; transition:opacity .2s ease !important; }\nhtml .ab-nav a:hover{ opacity:1 !important; }\nhtml .ab-announce{ font-size:11px !important; letter-spacing:.06em !important; }\n\n/* ---- 2) منيو الموبايل: بيفتح بس visibility بيفضل hidden ---- */\nhtml .ab-mobile-menu.ab-open, html .ab-mobile-menu.ab-open *{ visibility:visible !important; }\nhtml .ab-mobile-overlay.ab-open{ visibility:visible !important; }\nhtml .ab-mobile-menu.ab-open a{ color:#151E21 !important; }\n\n/* ---- 3) أيقونات كانت width:0 جوه الفلكس ---- */\nhtml .ab-footer-subscribe-btn svg{ width:20px !important; height:20px !important; flex:0 0 20px !important; min-width:20px !important; }\nhtml .ab-fixed-buy-qty-btn{ width:34px !important; height:34px !important; flex:0 0 34px !important; min-width:34px !important; }\n\n/* ---- 4) شيل Powered by ---- */\nhtml .ab-footer-powered{ display:none !important; }\n\n/* ---- 5) زرار إضافة السلة على الكروت ---- */\nhtml .ab-plist-add-btn, html .ab-pgrid-add-btn, html .ab-featured-add-btn{\n  display:flex !important; align-items:center !important; justify-content:center !important;\n  opacity:1 !important; visibility:visible !important;\n  width:40px !important; height:40px !important; min-width:40px !important;\n  padding:0 !important; border-radius:50% !important;\n  background:#FFFFFF !important; border:1px solid #E5E0D8 !important;\n  box-shadow:0 2px 10px rgba(21,30,33,.12) !important;\n  transition:background .2s ease, transform .2s ease !important;\n}\nhtml .ab-plist-add-btn::before, html .ab-pgrid-add-btn::before, html .ab-featured-add-btn::before{\n  background-color:#151E21 !important; width:19px !important; height:19px !important;\n}\nhtml .ab-plist-add-btn:hover, html .ab-pgrid-add-btn:hover, html .ab-featured-add-btn:hover{\n  background:#151E21 !important; transform:scale(1.06) !important;\n}\nhtml .ab-plist-add-btn:hover::before, html .ab-pgrid-add-btn:hover::before, html .ab-featured-add-btn:hover::before{\n  background-color:#E9E1D3 !important;\n}\n\n/* ---- باقي العناصر ---- */\nhtml .ab-featured-price, html .ab-price-sale{ color:#151E21 !important; }\nhtml .ab-price-old{ color:#5F6A6E !important; }\nhtml .ab-sale-badge, html .ab-featured-badge{ background:#D3A24A !important; color:#151E21 !important; }\nhtml .ab-featured-card, html .ab-pgrid-card, html .ab-plist-card{ background:#FFFFFF !important; border:1px solid #E5E0D8 !important; }\nhtml .ab-featured-card:hover{ border-color:#151E21 !important; box-shadow:0 4px 20px rgba(21,30,33,.10) !important; }\nhtml .ab-featured-hero{ background:#FFFFFF !important; }\nhtml .ab-featured-hero-cta{ background:#151E21 !important; color:#E9E1D3 !important; }\nhtml .content_container h2, html .content_container h3,\nhtml .ab-featured-products h2, html .ab-featured-products h3{ color:#151E21 !important; }\nhtml .content_container h2::after, html .content_container h3::after,\nhtml .ab-featured-products h2::after, html .ab-featured-products h3::after{ background:#D3A24A !important; }\nhtml input, html select, html textarea{ background:#FFFFFF !important; border:1px solid #E5E0D8 !important; color:#151E21 !important; }\nhtml input:focus, html select:focus, html textarea:focus{ border-color:#151E21 !important; box-shadow:0 0 0 2px rgba(21,30,33,.12) !important; }\nhtml button[type=\"submit\"]{ background:#151E21 !important; color:#E9E1D3 !important; }\nhtml .ab-footer-links a:hover{ color:#D3A24A !important; }\nhtml .ab-footer-subscribe-btn{ background:#D3A24A !important; color:#151E21 !important; }\nhtml .ab-comparison-title{ color:#151E21 !important; }\nhtml .ab-comp-handle-circle{ background:#D3A24A !important; }\nhtml .ab-comp-image-label{ background:rgba(21,30,33,.85) !important; color:#E9E1D3 !important; }\n\n/* perf 09-08-2026: reserve space (CLS) + cut main-thread work */\nhtml .ab-header .ab-logo img{ aspect-ratio:900/231 !important; }\nhtml .ab-comp-image img{ aspect-ratio:800/532; width:100%; height:auto; object-fit:cover; }\nimg[loading=\"lazy\"]:not([width]):not([height]){ aspect-ratio:1/1.2; height:auto; }\n.trust-promise img,.trust-promise svg{ width:52px; height:52px; object-fit:contain; flex:0 0 52px; }\n.ab-comparison-section,.eo-home-section.editorial-feature,.eo-home-section.custom-static-promo{ content-visibility:auto; contain-intrinsic-size:auto 600px; }\n@media (prefers-reduced-motion:reduce){ *,*::before,*::after{ animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; } }\n\u003c/style\u003e","theme":"pearl","lang":"ar","meta_description":"تابلوهات وديكور حائط بتصميمات مودرن — إسلامي، طبيعة، أطفال، أبستراكت وأطقم جاليري وول. خامة خشب وقماش عالي الجودة، شحن مجاني لكل المحافظات، والدفع عند الاستلام.","disable_auto_select_city":false,"disable_auto_select_variant":false,"max_order_items":0,"is_custom_theme":true,"is_description_in_details":true,"is_breadcrumbs_in_details":false},"currencyId":"6z00d6v2f3jv3068xz85d0dzd9xx0960d7d6vd4844010dvv24j8336672xz7xv7","hasError":false,"themeSettings":{"is_custom_theme":true,"header_html":"\u003cscript\u003e\r\n  (function () {\r\n    var path = window.location.pathname.replace(/\\/+$/, \"\");\r\n    var isHomeRoute = path === \"\" || /^\\/[a-z]{2}$/.test(path);\r\n    if (isHomeRoute) document.documentElement.classList.add(\"ab-route-home\");\r\n    else document.documentElement.classList.remove(\"ab-route-home\");\r\n  })();\r\n\u003c/script\u003e\r\n\u003cdiv class=\"ab-theme\"\u003e\r\n  \r\n  \r\n  \r\n  \r\n  \r\n  \r\n  \u003cscript\u003e\r\n  (function () {\r\n    try {\r\n      window.__AB_CART_UPSELL__ = {\r\n        enabled: true,\r\n        title: \"You may also like\",\r\n        titleAr: \"قد يعجبك أيضاً\",\r\n        ids: \"\"\r\n      };\r\n    } catch (e) {}\r\n  })();\r\n  \u003c/script\u003e\r\n  \r\n  \r\n  \u003cstyle\u003e\r\n    :root {\r\n      --logo-height-desktop: 47px;\r\n      --logo-height-mobile: 20px;\r\n      --home-logo-filter: brightness(0) invert(1);\r\n      --header-height-desktop: 66px;\r\n      --header-height-mobile: 60px;\r\n      --product-badge-bg: #cd1515;\r\n      --product-badge-text: #fff;\r\n      --price-size-mobile: 12px;\r\n      --price-size-desktop: 14px;\r\n      --name-product-size-mobile: 12px;\r\n      --name-product-size-desktop: 16px;\r\n      \r\n      --section-heading-font: inherit;\r\n      \r\n    }\r\n    @media (min-width: 980px) {\r\n      html.ab-nav-pending .header-col-left .ab-nav {\r\n        opacity: 0;\r\n        pointer-events: none;\r\n      }\r\n    }\r\n  \u003c/style\u003e\r\n  \r\n  \u003cstyle\u003e\r\n    .ab-theme.is-homepage:not(.scrolled) .ab-header,\r\n    html.ab-route-home .ab-theme:not(.scrolled) .ab-header,\r\n    body.is-home .ab-theme:not(.scrolled) .ab-header {\r\n     --hd-text: #fff;\r\n    }\r\n    .ab-theme.is-homepage:not(.scrolled) .ab-header .ab-logo img,\r\n    html.ab-route-home .ab-theme:not(.scrolled) .ab-header .ab-logo img,\r\n    body.is-home .ab-theme:not(.scrolled) .ab-header .ab-logo img {\r\n      filter: var(--home-logo-filter, brightness(0) invert(1));\r\n    }\r\n    .ab-theme.is-homepage:not(.scrolled) .ab-header .ab-cart-count,\r\n    html.ab-route-home .ab-theme:not(.scrolled) .ab-header .ab-cart-count,\r\n    body.is-home .ab-theme:not(.scrolled) .ab-header .ab-cart-count {\r\n      filter: none !important;\r\n      background: #ffffff !important;\r\n      color: #000000 !important;\r\n      border-color: #ffffff !important;\r\n    }\r\n  \u003c/style\u003e\r\n  \r\n   \r\n    \u003cdiv class=\"ab-announce\"\u003eشحن مجاني لكل المحافظات | الدفع عند الاستلام | تصنيع يدوي بالكامل\u003c/div\u003e\r\n  \r\n\r\n  \u003cheader id=\"eo-header\" class=\"ab-header\"\u003e\r\n    \u003cdiv class=\"ab-header-inner\"\u003e\r\n\r\n      \u003cdiv class=\"header-col-left\"\u003e\r\n        \u003cscript\u003edocument.documentElement.classList.add(\"ab-nav-pending\");\u003c/script\u003e\r\n        \u003cbutton id=\"eo-menu-btn\" class=\"ab-hamburger\" aria-label=\"Menu\"\u003e\r\n\u003csvg width=\"14\" height=\"14\" viewBox=\"0 0 14 14\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"\u003e\r\n  \u003cpath d=\"M1 3.5H13\" stroke=\"currentColor\" stroke-width='1' stroke-linecap=\"round\"\u003e\u003c/path\u003e\r\n  \u003cpath d=\"M1 10.5H13\" stroke=\"currentColor\" stroke-width='1' stroke-linecap=\"round\"\u003e\u003c/path\u003e\r\n\u003c/svg\u003e        \u003c/button\u003e\r\n        \u003ca href=\"/search\" class=\"ab-icon-btn search-btn ab-mobile-search\" aria-label=\"Search\"\u003e\u003c/a\u003e\r\n        \u003cnav class=\"ab-nav\"\u003e\r\n          \u003ca href=\"/\" data-ar=\"الرئيسية\"\u003eHome\u003c/a\u003e\r\n          \r\n            \r\n              \u003ca href=\"/collections/new-arrivals\"\u003eوصل حديثاً\u003c/a\u003e\r\n            \r\n          \r\n            \r\n              \u003ca href=\"/collections/tamanina-tooleya\"\u003eتابلوهات الطمأنينة\u003c/a\u003e\r\n            \r\n          \r\n            \r\n              \u003ca href=\"/collections/sa3ada-ardeya\"\u003eتابلوهات السعادة\u003c/a\u003e\r\n            \r\n          \r\n            \r\n              \u003ca href=\"/collections/sakina\"\u003eتابلوهات السكينة\u003c/a\u003e\r\n            \r\n          \r\n            \r\n              \u003ca href=\"/collections/ayat-quran\"\u003eتابلوهات آيات وقرآن الفاخرة\u003c/a\u003e\r\n            \r\n          \r\n            \r\n              \u003ca href=\"/collections/moled-nabawy\"\u003eدعوة تستقبل بيها ضيوفك\u003c/a\u003e\r\n            \r\n          \r\n        \u003c/nav\u003e\r\n      \u003c/div\u003e\r\n\r\n      \u003cdiv class=\"header-col-center\"\u003e\r\n        \u003ca href=\"/\" class=\"ab-logo\"\u003e\r\n          \u003cimg src=\"_ext/files.easy-orders.net/1785590211820727500.png\" alt=\"JAMILLASTORE | تابلوهات مودرن وديكور حائط لكل بيت\" /\u003e\r\n        \u003c/a\u003e\r\n      \u003c/div\u003e\r\n\r\n      \u003cdiv class=\"header-col-right\"\u003e\r\n        \u003cbutton type=\"button\" id=\"header-lang-btn\" class=\"ab-icon-btn lang-btn\" aria-label=\"Change Language\" hidden onclick=\"this.dispatchEvent(new CustomEvent('lang-click',{bubbles:true,detail:{anchor:this}}))\"\u003e\u003c/button\u003e\r\n\r\n        \u003ca href=\"/search\" class=\"ab-icon-btn search-btn ab-mobile-search\" aria-label=\"Search\"\u003e\u003c/a\u003e\r\n\r\n         \r\n\r\n        \u003cbutton type=\"button\" class=\"ab-icon-btn cart-btn\" aria-label=\"Cart\" onclick=\"this.dispatchEvent(new CustomEvent('cart-click',{bubbles:true}))\"\u003e\r\n          \u003cspan id=\"header-cart-count\" class=\"ab-cart-count\" data-count-kind=\"cart\" hidden\u003e0\u003c/span\u003e\r\n        \u003c/button\u003e\r\n        \r\n      \u003c/div\u003e\r\n\r\n    \u003c/div\u003e\r\n  \u003c/header\u003e\r\n\r\n  \u003cdiv id=\"eo-mobile-overlay\" class=\"ab-mobile-overlay\"\u003e\u003c/div\u003e\r\n  \u003cdiv id=\"eo-mobile-menu\" class=\"ab-mobile-menu\"\u003e\r\n    \u003cdiv class=\"ab-mobile-menu-header\"\u003e\r\n      \u003cbutton id=\"eo-mobile-close\" class=\"ab-mobile-close\" aria-label=\"Close menu\"\u003e\u003c/button\u003e\r\n      \u003ca href=\"/\" class=\"ab-logo\"\u003e\r\n        \u003cimg src=\"_ext/files.easy-orders.net/1785590211820727500.png\" alt=\"JAMILLASTORE | تابلوهات مودرن وديكور حائط لكل بيت\" /\u003e\r\n      \u003c/a\u003e\r\n    \u003c/div\u003e\r\n    \u003cnav class=\"ab-mobile-nav\"\u003e\r\n      \u003ca href=\"/\"\u003e\u003cspan data-ar=\"الرئيسية\"\u003eHome\u003c/span\u003e\u003c/a\u003e\r\n      \r\n        \r\n          \u003ca href=\"/collections/new-arrivals\"\u003e\u003cspan\u003eوصل حديثاً\u003c/span\u003e\u003c/a\u003e\r\n        \r\n      \r\n        \r\n          \u003ca href=\"/collections/tamanina-tooleya\"\u003e\u003cspan\u003eتابلوهات الطمأنينة\u003c/span\u003e\u003c/a\u003e\r\n        \r\n      \r\n        \r\n          \u003ca href=\"/collections/sa3ada-ardeya\"\u003e\u003cspan\u003eتابلوهات السعادة\u003c/span\u003e\u003c/a\u003e\r\n        \r\n      \r\n        \r\n          \u003ca href=\"/collections/sakina\"\u003e\u003cspan\u003eتابلوهات السكينة\u003c/span\u003e\u003c/a\u003e\r\n        \r\n      \r\n        \r\n          \u003ca href=\"/collections/ayat-quran\"\u003e\u003cspan\u003eتابلوهات آيات وقرآن الفاخرة\u003c/span\u003e\u003c/a\u003e\r\n        \r\n      \r\n        \r\n          \u003ca href=\"/collections/moled-nabawy\"\u003e\u003cspan\u003eدعوة تستقبل بيها ضيوفك\u003c/span\u003e\u003c/a\u003e\r\n        \r\n      \r\n    \u003c/nav\u003e\r\n    \u003cdiv class=\"ab-mobile-nav-footer\"\u003e\r\n      \u003cbutton type=\"button\" id=\"header-lang-mobile\" class=\"ab-mobile-account-link ab-mobile-account-link--lang lang-btn\" aria-label=\"Change Language\" data-ar-label=\"تغيير اللغة\" hidden\u003e\r\n        \u003csvg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"\u003e\r\n          \u003cpath d=\"m5 8 6 6\"\u003e\u003c/path\u003e\r\n          \u003cpath d=\"m4 14 6-6 2-3\"\u003e\u003c/path\u003e\r\n          \u003cpath d=\"M2 5h12\"\u003e\u003c/path\u003e\r\n          \u003cpath d=\"M7 2h1\"\u003e\u003c/path\u003e\r\n          \u003cpath d=\"m22 22-5-10-5 10\"\u003e\u003c/path\u003e\r\n          \u003cpath d=\"M14 18h6\"\u003e\u003c/path\u003e\r\n        \u003c/svg\u003e\r\n        \u003cspan data-ar=\"تغيير اللغة\" data-fr=\"Changer de langue\" data-es=\"Cambiar idioma\" data-it=\"Cambia lingua\" data-de=\"Sprache ändern\"\u003eChange Language\u003c/span\u003e\r\n      \u003c/button\u003e\r\n    \u003c/div\u003e\r\n  \u003c/div\u003e\r\n\u003c/div\u003e\r\n\u003clink rel=\"preconnect\" href=\"https://fonts.googleapis.com\"\u003e\r\n\u003clink rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin\u003e\r\n","theme_style":"_ext/files.easy-orders.net/1796131131796981679style.css","theme_script":"_ext/files.easy-orders.net/1796131131941344975script.js","palette":{"ft_bg":"","hd_bg":"#FFFFFF","ann_bg":"#151E21","body_bg":"#FFFFFF","ft_text":"","hd_text":"#151E21","ann_text":"#E9E1D3","input_bg":"#FFFFFF","body_text":"#151E21","buy_btn_bg":"#151E21","crt_btn_bg":"#FFFFFF","input_text":"#151E21","buy_btn_text":"#E9E1D3","crt_btn_text":"#151E21","input_border":"#E5E0D8","buy_btn_border":"#151E21","crt_btn_border":"#E5E0D8","checkout_form_bg":"#F5F4F2","product_name_text":"#151E21","product_price_text":"#5F6A6E","checkout_heading_text":"#151E21","product_sale_price_text":"#151E21"},"theme_data":{"preloader_style":"logo_fade","product_badge_bg":"#cd1515","footer_show_brand":true,"preloader_enabled":false,"price_size_mobile":12,"logo_height_mobile":20,"price_size_desktop":14,"product_badge_text":"#fff","footer_show_payment":true,"logo_height_desktop":47,"section_heading_font":"","footer_show_subscribe":true,"home_header_white_text":true,"home_logo_white_filter":true,"footer_subscribe_heading":"اعرف أول واحد عن القطع الجديدة","name_product_size_mobile":12,"name_product_size_desktop":16,"announcement_bar_separator":"star","preloader_logo_white_filter":true,"footer_subscribe_description":"عروض وتصاميم جديدة قبل ما تنزل للكل"},"theme_config":{"footer":{"is_use_config":false},"header":{"is_use_config":false},"palette":{"ft_bg":"","hd_bg":"#FFFFFF","ann_bg":"#151E21","body_bg":"#FFFFFF","ft_text":"","hd_text":"#151E21","ann_text":"#E9E1D3","input_bg":"#FFFFFF","body_text":"#151E21","buy_btn_bg":"#151E21","crt_btn_bg":"#FFFFFF","input_text":"#151E21","buy_btn_text":"#E9E1D3","crt_btn_text":"#151E21","input_border":"#E5E0D8","buy_btn_border":"#151E21","crt_btn_border":"#E5E0D8","checkout_form_bg":"#F5F4F2","product_name_text":"#151E21","product_price_text":"#5F6A6E","checkout_heading_text":"#151E21","product_sale_price_text":"#151E21"},"theme_data":{"preloader_style":"logo_fade","product_badge_bg":"#cd1515","footer_show_brand":true,"preloader_enabled":false,"price_size_mobile":12,"logo_height_mobile":20,"price_size_desktop":14,"product_badge_text":"#fff","footer_show_payment":true,"logo_height_desktop":47,"section_heading_font":"","footer_show_subscribe":true,"home_header_white_text":true,"home_logo_white_filter":true,"footer_subscribe_heading":"اعرف أول واحد عن القطع الجديدة","name_product_size_mobile":12,"name_product_size_desktop":16,"announcement_bar_separator":"star","preloader_logo_white_filter":true,"footer_subscribe_description":"عروض وتصاميم جديدة قبل ما تنزل للكل"},"announcement_bar":{"is_use_config":false}},"is_description_in_details":true,"is_breadcrumbs_in_details":false},"localThemeUrl":"","category":{"id":"bf1e187d-c8a0-469a-a5da-9cd93cb32c5b","updated_at":"2026-08-08T23:00:02.421338Z","thumb":"_ext/easyorders.fra1.digitaloceanspaces.com/1786230000267659507.jpg","created_at":"2026-07-31T18:44:11.037896Z","name":"تابلوهات آيات وقرآن الفاخرة","store_id":"3da1276f-4795-4b2b-a302-fc1cfa989301","children":null,"slug":"ayat-quran","show_in_header":true,"products":null,"position":1,"content":"\u003cdiv dir=\"rtl\" style=\"font-family:Cairo,sans-serif;\"\u003e\n\u003cp style=\"font-size:16px;line-height:1.9;color:#3d4550;margin:0 0 12px;\"\u003eأفخم ما نصنعه. خلفية خشب محفورة حفر غائر بأسماء الله الحسنى وبالخط العربي، وفوقها الآية بارزة بعنصر مشغول بالإيد — نسيج عتيق، سجاد أصلي، أو بوكليه فرنسي — والكل جوّه إطار خشبي متين. قطعة بتلعب بالضوء والظل، مش صورة مطبوعة على قماش.\u003c/p\u003e\n\u003cdiv style=\"display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;\"\u003e\n\u003cspan style=\"background:#f2efe9;color:#2c333b;border-radius:999px;padding:7px 14px;font-size:14px;\"\u003eشحن مجاني لكل المحافظات\u003c/span\u003e\n\u003cspan style=\"background:#f2efe9;color:#2c333b;border-radius:999px;padding:7px 14px;font-size:14px;\"\u003eالدفع عند الاستلام\u003c/span\u003e\n\u003cspan style=\"background:#f2efe9;color:#2c333b;border-radius:999px;padding:7px 14px;font-size:14px;\"\u003eتصنيع يدوي بالكامل\u003c/span\u003e\n\u003cspan style=\"background:#f2efe9;color:#2c333b;border-radius:999px;padding:7px 14px;font-size:14px;\"\u003eضمان سنة كاملة\u003c/span\u003e\n\u003c/div\u003e\n\u003ctable style=\"width:100%;border-collapse:collapse;font-size:15px;\"\u003e\n\u003ctr style=\"background:#2c333b;color:#fff;\"\u003e\u003cth style=\"padding:10px;text-align:right;\"\u003eالمقاس\u003c/th\u003e\u003cth style=\"padding:10px;text-align:right;\"\u003eمناسب لإيه\u003c/th\u003e\u003cth style=\"padding:10px;text-align:right;\"\u003eالقطع\u003c/th\u003e\u003c/tr\u003e\n\u003ctr style=\"border-bottom:1px solid #e5e0d8;\"\u003e\u003ctd style=\"padding:10px;\"\u003e120×60\u003c/td\u003e\u003ctd style=\"padding:10px;\"\u003eحيطة عريضة جداً فوق كنبة كبيرة\u003c/td\u003e\u003ctd style=\"padding:10px;\"\u003eجنة\u003c/td\u003e\u003c/tr\u003e\n\u003ctr style=\"border-bottom:1px solid #e5e0d8;\"\u003e\u003ctd style=\"padding:10px;\"\u003e100×70\u003c/td\u003e\u003ctd style=\"padding:10px;\"\u003eالقطعة المحورية في الصالة\u003c/td\u003e\u003ctd style=\"padding:10px;\"\u003eسلطان · وقار · ياقوت · فضل الله\u003c/td\u003e\u003c/tr\u003e\n\u003ctr\u003e\u003ctd style=\"padding:10px;\"\u003e50×90\u003c/td\u003e\u003ctd style=\"padding:10px;\"\u003eحيطة ضيقة أو جنب الباب\u003c/td\u003e\u003ctd style=\"padding:10px;\"\u003eمقام الرزق\u003c/td\u003e\u003c/tr\u003e\n\u003c/table\u003e\n\u003c/div\u003e","is_advanced_content":true}},"__N_SSP":true},"page":"/collections/[id]","query":{"id":"ayat-quran"},"buildId":"v4.0.74","assetPrefix":"https://cdn.easy-orders.net","isFallback":false,"dynamicIds":[85319,27649],"gssp":true,"appGip":true,"scriptLoader":[]}</script><script>/*sitegrab*/(function(){document.addEventListener('click',function(e){if(e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;var t=e.target;var a=t&&t.closest?t.closest('a[href]'):null;if(!a)return;if(a.target&&a.target!=='_self')return;if(a.hasAttribute('download'))return;var h=a.getAttribute('href');if(!h||h.charAt(0)==='#'||/^[a-zA-Z][a-zA-Z0-9+.-]*:/.test(h))return;e.preventDefault();e.stopPropagation();window.location.href=h;},true);})();</script></body></html>
